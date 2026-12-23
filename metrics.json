@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23 05:02",
+  "generado": "2026-12-23 12:29",
   "pagina": "Yo Desarrollo",
   "ig_id": "17841450186275686",
   "cuentas": [
@@ -15,15 +15,86 @@
   "posts": [
     {
       "red": "IG",
+      "tipo": "Reel",
+      "id": "17967039288263871",
+      "permalink": "https://www.instagram.com/reel/DhTJGWUBDsh/",
+      "fecha": "2026-12-23",
+      "titulo": "Tu terreno puede tener una ruta, no solo una esperanza.",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/970772262_18103597100672876_3182378255204641541_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=xgA3gzja3yEQ7kNvwHjdIL9&_nc_oc=Adp7xBO5l5or1vLntOiq-L7lnNqojSdXSo__edcXCjJLQVpIZExYX3WaILMvUCKi1uQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQI1UCJL7ucAQD1UIJg2hAIdJTEc8Hl1p5s-jc2mgTRgA7u0PQgfjSb1p2jrq6-ACof_sC0vjY2gqQ&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQUylZZJp-0TE2wpjIsJ15c75D7evxrWS7uO8BewkLbNuw&oe=6B320C72",
+      "cover": "covers/17967039288263871.jpg",
+      "reach": 1,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "views": 4,
+      "watch_avg": 51813,
+      "watch_total": 155439,
+      "profile_visits": null,
+      "follows": null,
+      "reach_follower": null,
+      "reach_nonfollower": null,
+      "interacciones": 2,
+      "er": 200.0,
+      "save_rate": 0.0,
+      "cuenta": "yod",
+      "cuenta_nombre": "Yo Desarrollo",
+      "leads_atribuidos": 0,
+      "citas_atribuidas": 0,
+      "serie": [
+        {
+          "t": "2026-12-23 12:29",
+          "reach": 1,
+          "inter": 2
+        }
+      ]
+    },
+    {
+      "red": "FB",
+      "tipo": "Added Video",
+      "id": "103075448823440_1216367020901300",
+      "permalink": "https://www.facebook.com/reel/1715955353374984/",
+      "fecha": "2026-12-23",
+      "titulo": "Tu terreno puede tener una ruta, no solo una esperanza.",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/982810999_1693428795595778_916552187393246266_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=P7qNoHjm_9wQ7kNvwFBX8Yo&_nc_oc=AdoncTimF3Z3nU2n19Dihcy-Vuq4Vh4NTg7g0_E0fgfr6xazqw0wlFwWYqggVMORMg0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKINJmkhbhuS1ueL9jbvVRprhHFLsBH9aSKfUb8cMqFLt7K4PZobq8CalzH5fRMf_VSULT5i6B4CA&oh=00_AQXTJjbqliZIsixfhax90mVKUK1D1WnX68gAGYJaPWPGTQ&oe=6B31EDEC",
+      "cover": "covers/103075448823440_1216367020901300.jpg",
+      "reach": null,
+      "likes": 0,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "clicks": 0,
+      "views": 0,
+      "profile_visits": null,
+      "follows": null,
+      "reach_follower": null,
+      "reach_nonfollower": null,
+      "interacciones": 1,
+      "er": null,
+      "save_rate": null,
+      "cuenta": "yod",
+      "cuenta_nombre": "Yo Desarrollo",
+      "leads_atribuidos": 0,
+      "citas_atribuidas": 0,
+      "serie": [
+        {
+          "t": "2026-12-23 12:29",
+          "reach": null,
+          "inter": 1
+        }
+      ]
+    },
+    {
+      "red": "IG",
       "tipo": "Carrusel",
       "id": "18178320886461849",
       "permalink": "https://www.instagram.com/p/DhQVQVPoaNn/",
       "fecha": "2026-12-22",
       "titulo": "En Casa Pacífica la ciudad queda justo al sur, que aquí es también por donde el sol pega m",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958297099_17963281581285298_281357698615095077_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XXUbFIY8PSwQ7kNvwEdgfxa&_nc_oc=Adrgx2YTAOGZYw5E9JIrxRp7s-9_-WHRD0G0wsOIL-67lqbvwHhhMITwo7kP4okFneA&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV7GD83g4s_juC1Ag8JA4sO-6WjQg4gojOI7uUUBYp8iQ&oe=6B317583",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958297099_17963281581285298_281357698615095077_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XXUbFIY8PSwQ7kNvwHGCud4&_nc_oc=AdqYaAQcBmhFA9sTx5IixFcQ_Uu92AzOOLw9M9O1EYks9QpzTHR9nd5-ynVFRxwhRlA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVL3P72Vb5NzLnFhhkDwbe1ZUhGkn4vxlwuDLz-XiLz_g&oe=6B31E603",
       "cover": "covers/18178320886461849.jpg",
-      "reach": 156,
-      "likes": 4,
+      "reach": 176,
+      "likes": 5,
       "comments": 0,
       "shares": 1,
       "saves": 0,
@@ -34,8 +105,8 @@
       "follows": 2,
       "reach_follower": null,
       "reach_nonfollower": null,
-      "interacciones": 5,
-      "er": 3.21,
+      "interacciones": 6,
+      "er": 3.41,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -43,9 +114,9 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 156,
-          "inter": 5
+          "t": "2026-12-23 12:29",
+          "reach": 176,
+          "inter": 6
         }
       ]
     },
@@ -56,7 +127,7 @@
       "permalink": "https://www.facebook.com/reel/3281941218667963/",
       "fecha": "2026-12-21",
       "titulo": "¿Ya sabes cómo le dicen a tu terreno? En la colonia le dicen «el baldío». Tu terreno sí ti",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t15.5256-10/958144150_1470515635195058_7312814177616354376_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=bTQkiFWv5kMQ7kNvwGHJPKh&_nc_oc=AdoSDEtXdQvaVzGhJ9_3fyECpfGjqL_pEYWlI-a_yX4ZC9t4ZyvtySp0WKprh50wT6Y&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLi3w71JM79gzam0VM3vZIrtO5Oa1GENxM0ccWEYL2qiW-xyL03OtRNtf6kCEXMBC-u6kCAbCtzlA&oh=00_AQVaGJrF8v84JUII3Ctko1o0f49PndjRGPHm-XQhfqOWzw&oe=6B3191AA",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/958144150_1470515635195058_7312814177616354376_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=i1lnYC5-oqEQ7kNvwEOeFJQ&_nc_oc=Adr4avjTLVQivHV4w1iaBLbIVokHM0s_rJTD5ixk2-IoEHA8ccG96Z6qLC_mdMQjTV4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJPyvNwQFaGvVT9d5wkFndvIEw09NDRDHX0nZ8pjRjD0iMf19Z1wHqXcN4Qdo8-Unjjfz0lhZQv4w&oh=00_AQWSOU6IS9A6xNUfJJI707cPA8aMG1KNca1AASYv7092UQ&oe=6B32022A",
       "cover": "covers/103075448823440_1214058841132118.jpg",
       "reach": null,
       "likes": 0,
@@ -78,7 +149,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -91,7 +162,7 @@
       "permalink": "https://www.instagram.com/reel/DhMIvf8s8Sl/",
       "fecha": "2026-12-20",
       "titulo": "La identidad de un proyecto no se improvisa. Antes de la primera piedra ya está decidido q",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/958216754_18103256630672876_7546927287199157664_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=t8V-4tCYLWwQ7kNvwGpTCEf&_nc_oc=Adq9A4hAcaOWVZJ1fDTtj8lae79QkQjYxSRXvygdyNLYuEh9tOI1mDwpRz066-QGfQg&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQLLh1s2TFSBlvSQmCKSTui_En9HOv8BzVF2DblwIlwtBPezzFIMST11odZPNfrpB2vyxpTZKW6pUg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQURlbwS3WcaYnSiyYuxo7BjwFuxn73Z-9GpIzKEhm_6aw&oe=6B318E05",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958216754_18103256630672876_7546927287199157664_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=t8V-4tCYLWwQ7kNvwFLLw5w&_nc_oc=AdqM3ej2w_HlTJ3WIZcjrEdzH5wH4-KdfiBXfiP8T47DbPXv9nrvXNvqC55S9Kt4rpc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQKf6hpy7iQlzAHh9S2ZjYgScrclx5mOg1RTEOJN63EUehk-jb12ji6OaWXZ6VH_l36m8sLtWNmkUQ&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQUYtJFigsA_uSz4Aci4_KyJ9rXvYZHoUuNm2nOO5PlRLg&oe=6B31FE85",
       "cover": "covers/18351126682248545.jpg",
       "reach": 4,
       "likes": 0,
@@ -114,7 +185,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 4,
           "inter": 1
         }
@@ -127,7 +198,7 @@
       "permalink": "https://www.facebook.com/reel/2134752083837511/",
       "fecha": "2026-12-20",
       "titulo": "La identidad de un proyecto no se improvisa. Antes de la primera piedra ya está decidido q",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t15.5256-10/971269169_3434310220276083_2136683919423806984_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=hjFMX6swh6gQ7kNvwHi-yPM&_nc_oc=AdpAC2dRNbKf_suO1PZNEIAJn0UH0BNVyNMCpQds6ktVIMYQT_uVLpuTnX0eflC9r24&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJRlisIKsihu860HUPGzGafT7mybgVMkWywTYBGe-wyitn8n90StBtSkc53yEFycKep18nE-6NBZw&oh=00_AQUIaozCCk7tHtklVDZoiN5iDGzrnY5OU8OUZJhTOSDRfg&oe=6B317701",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/971269169_3434310220276083_2136683919423806984_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=hjFMX6swh6gQ7kNvwFqE7E2&_nc_oc=AdoCpfzugEi99xGuobBgBFOGU5ECAWoRbjTxi6232_24vVUv7WvbFKmg_dEtPONFAVg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKA-k59Fq2ByWPpefmE370DZM8_btClODQoV3M5r4f2NYDjwjqZQoctGTJjPVnNERCI-hwuFAYSoA&oh=00_AQV24NiGSu2KaNtOkIqAGhWjh59SXH-kh-yHEDkdOzVNGQ&oe=6B31E781",
       "cover": "covers/103075448823440_1213291841208818.jpg",
       "reach": null,
       "likes": 0,
@@ -149,7 +220,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -162,7 +233,7 @@
       "permalink": "https://www.facebook.com/reel/1897681844990478/",
       "fecha": "2026-12-18",
       "titulo": "¿Y si descubres qué puede ser realmente tu terreno?",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/904641161_1722125875924192_7083444301874874749_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=QM6mlzggy0YQ7kNvwGqZ54S&_nc_oc=AdrTJqFfAD-fFx9e1mhSUyT9hP8H-iZ8K7tq8FxeNd3CoO5BycD4-9tU8rE8cJnZG4E&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLTaOtiM-KU7Wm6gwF2CEgcFJH3MOkc9isy39S0sNCYfl-Jcx3Asa-VHP4Lkl_DLc6QvFZxo8Rzvw&oh=00_AQWS0lPEdzTKlvuoBIU8xG5meVb7LLEjoKx2_USRVil62g&oe=6B31865F",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/904641161_1722125875924192_7083444301874874749_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=QM6mlzggy0YQ7kNvwEzIbfy&_nc_oc=Adocrv4r6NQvMJslekgqgeRM3FwdIeHdm4mLwyYqh_t9n2T4nVB1327amtGO729Pa3U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJc2sK1caCrGh4voj5cQbxsGdrQUO3GRL85F5DPn58jDwvbm3zXV1gV3PncMOt5i39Fy44L990A0w&oh=00_AQXPeKYCWSuT1Cyz_SLtSSbTOQHdugAraIhiYtNLLWyDYg&oe=6B31F6DF",
       "cover": "covers/103075448823440_1211211548083514.jpg",
       "reach": null,
       "likes": 0,
@@ -184,7 +255,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -197,7 +268,7 @@
       "permalink": "https://www.instagram.com/reel/DhEtOi_JSYH/",
       "fecha": "2026-12-17",
       "titulo": "¿Y si descubres qué puede ser realmente tu terreno?",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/957892717_18102888413672876_1852760473354468723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7S5PGdCV5MMQ7kNvwG2ihgh&_nc_oc=AdqywQCxrJJ7kYRQWiMTPBZW1tE9_NMj6-up7TKmStaF7L07OVMXuzvKctM8uBHEq1A&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQJHBlpxYq7GBHqZuUBMfp6swhT6juJsbPqvFbdHirEJzdX-jOtKBmm58lazQP0-bb8p1Igz3Bx0pQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVrgb7xNE_O_WxTEul6785bG2ogD_cQH2I4ASxBHHKpIg&oe=6B3186CF",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/957892717_18102888413672876_1852760473354468723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=7S5PGdCV5MMQ7kNvwFPmh8I&_nc_oc=Adosc_4OOFRTVLKyJeK0yZHqA8L6VfiYOp1bv3XgElh4z0-MMBiWd14zO3T-t24NulA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQLcMcwWkyvC8bHM0WUk4VsPsvAANlaxrbVBu3HQaVdHnsKw5ss6COd3Tiy3nk2-e84zdgDz7RGDtQ&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQWcBaiFPpNN27mkgKprI1d5hpWuA2xiLmZZflkLpgvVHw&oe=6B31F74F",
       "cover": "covers/17880354162587438.jpg",
       "reach": 5,
       "likes": 0,
@@ -220,7 +291,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 5,
           "inter": 1
         }
@@ -233,7 +304,7 @@
       "permalink": "https://www.instagram.com/reel/Dg_sLkGu2lt/",
       "fecha": "2026-12-15",
       "titulo": "¿Ya sabes cómo le dicen a tu terreno?",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/957945636_18102561203672876_3790986204158714937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FQnclXJlZawQ7kNvwH-2ZgE&_nc_oc=AdqORlGv40Si7x6NILaATgR3nspDQio0bLPk7oroq3ByAiCECfxw_dIkY2ZPFg3jMQk&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQIoOCoH9HFuzlM9YkI63TkeNGALT_4UxqIa1GrojxLnAP2u965j90GaCr2esRsEeoiCrRxG-ldfxg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVCrzFDMtdyo7ISXMAU7f-AEK7rbHuMbFPArYpDd_Dqgw&oe=6B319010",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/957945636_18102561203672876_3790986204158714937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=FQnclXJlZawQ7kNvwFNKvy9&_nc_oc=Ado9vVvikvlK9n0Gz_eZCqpVPQIXGEYRaVNjKeKQl7xk_G3t9SDZKWYSA0qg7Fgy4B8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQLSBScJjRSnOf-qiA9PHJljsGjfsRFFyuP_eRxTwdG6Lg9yL9zGxvWmcxw1W3Ch8xU8A-od5QAgWg&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQWPDHrz6k5tkfSjuepphnqsCfeXons3RMiRVbTx225Mww&oe=6B320090",
       "cover": "covers/18140461369775733.jpg",
       "reach": 21,
       "likes": 3,
@@ -256,7 +327,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 21,
           "inter": 4
         }
@@ -269,9 +340,9 @@
       "permalink": "https://www.instagram.com/p/DefNCH_mv3N/",
       "fecha": "2026-10-14",
       "titulo": "Una terraza para la carne asada sonorense, diseñada pensando en el sol. ",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t39.30808-6/850314988_1415592580724892_3765721896370322851_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mnbIanfjmX0Q7kNvwGItj3m&_nc_oc=AdofouUs0v_CQ0T07i3lPQQi6lcOy-0X5iSjp1PmkuaDrMUkmUfz84ZLmZGjPE0m0-c&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXe1SI9D1izctvCL28auJyvw9XMmJ_TvT6wVjRjxe9LIw&oe=6B317315",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/850314988_1415592580724892_3765721896370322851_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mnbIanfjmX0Q7kNvwGGr79n&_nc_oc=Ado3HE3gUGl_oK33y7MlH_v6EVhn1LbHDWhl-34XBYl84soxlptFKqgmXo-IUD24A5k&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWHJPO5YzZcqS0A-RxIHPAJyJ5_THu_8xK3AHaGIdbOfw&oe=6B31E395",
       "cover": "covers/17877955185564095.jpg",
-      "reach": 40,
+      "reach": 41,
       "likes": 6,
       "comments": 1,
       "shares": 0,
@@ -284,7 +355,7 @@
       "reach_follower": null,
       "reach_nonfollower": null,
       "interacciones": 7,
-      "er": 17.5,
+      "er": 17.07,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -292,8 +363,8 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 40,
+          "t": "2026-12-23 12:29",
+          "reach": 41,
           "inter": 7
         }
       ]
@@ -305,7 +376,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1415592607391556",
       "fecha": "2026-10-14",
       "titulo": "Una terraza para la carne asada sonorense, diseñada pensando en el sol. ",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/850314988_1415592580724892_3765721896370322851_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mnbIanfjmX0Q7kNvwGItj3m&_nc_oc=AdofouUs0v_CQ0T07i3lPQQi6lcOy-0X5iSjp1PmkuaDrMUkmUfz84ZLmZGjPE0m0-c&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQLvGLoJnVXUn5SjqVz2GFBGSj6340jH5wtsZ39URA1UwSEPZKgkTOaQ-TLXPaEClWFf_jcTLw5_Kg&oh=00_AQWumUYjPLb-WTxVKAxoDl17c3PMdTbcE-lfMEppTMR40w&oe=6B317315",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/850314988_1415592580724892_3765721896370322851_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mnbIanfjmX0Q7kNvwGGr79n&_nc_oc=Ado3HE3gUGl_oK33y7MlH_v6EVhn1LbHDWhl-34XBYl84soxlptFKqgmXo-IUD24A5k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQJzk7ogFBc1yh2iPt9VUPc3OL24L0WE2ayGD8iwHUB6HzqeetWsygXJ5AA4qGrDB0XSpnCkXfKovA&oh=00_AQXS8TbOTVC3pOU7ymcUhkRuefqafSSLCamOOH01oTHomQ&oe=6B31E395",
       "cover": "covers/110575521217018_1415592607391556.jpg",
       "reach": null,
       "likes": 0,
@@ -327,7 +398,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -340,7 +411,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/1137226155482054",
       "fecha": "2026-10-07",
       "titulo": "El que te quiere comprar ya hizo la cuenta.",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/841194521_1137225698815433_2673905567656861854_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sAMbGWQtuzUQ7kNvwHXmrhb&_nc_oc=AdpwhiU_IYz_NIrpwNkewJ46sAU055YzRjEXoAjuEZfGP422FdpZRe3BgFALYyr33S8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLLNXQJStURq3MDsFNmI7jfhfBwgEmpzrSRBu5u2cmaOoTXFaLYe1Oh-NNgPTPyoYtvRa9QltAq9g&oh=00_AQX2yL3hEGymgWrXLquw3S1A626RLgXbMcJEU8ocLa9XVg&oe=6B319BF9",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/841194521_1137225698815433_2673905567656861854_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sAMbGWQtuzUQ7kNvwHWswms&_nc_oc=AdoqqLaI2EFpfVwmIPU18CNPLc20SBSAWlXxPlKIcIiwaFp0etkhU0Zig7TJdKuBTlw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJNBq41-DJuHsvbievBlZkXBWk-hC5Sq9Crj31j8H2vPLvp5j-O1cMnRV2osivdqIYEfFeivZKP3g&oh=00_AQWTF3x5lqHpskYJHwB8EydOhLFmdgwB9gTsr6s6w3YazQ&oe=6B320C79",
       "cover": "covers/103075448823440_1137226155482054.jpg",
       "reach": null,
       "likes": 0,
@@ -362,7 +433,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -375,9 +446,9 @@
       "permalink": "https://www.instagram.com/p/DeHrFgsGqIk/",
       "fecha": "2026-10-05",
       "titulo": "Una cocina mirando al sur. En este proyecto, la cocina se orienta hacia una vista que vale",
-      "thumb": "https://scontent-dfw6-2.cdninstagram.com/v/t39.30808-6/836752422_1407105081573642_7893210572775419513_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tMJ19YeISuMQ7kNvwHE8pWT&_nc_oc=Adpk5UhTlgWK9CIH8SNQdrJLEjtym_UqwGEZk2jJWXFIYMCIP0lMxHMv6N2zC6Gloj0&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUp20T86DSdZQ7TdTVAwg_o5lQn3lvsJy-CAYsaFD4dUQ&oe=6B318062",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/836752422_1407105081573642_7893210572775419513_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tMJ19YeISuMQ7kNvwF4lO9r&_nc_oc=AdqzUGnBhYC0mBWMcUpsNIcnw4wffJqZlAGeU7aEULYoJkw0Ueaswi39were6MP8XQ8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWKq5vrUUtw5j0-Oe2wpuoHwzqZjfosFKNQic_zUHVBxw&oe=6B31F0E2",
       "cover": "covers/18130384324702701.jpg",
-      "reach": 46,
+      "reach": 47,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -390,7 +461,7 @@
       "reach_follower": null,
       "reach_nonfollower": null,
       "interacciones": 2,
-      "er": 4.35,
+      "er": 4.26,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -398,8 +469,8 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 46,
+          "t": "2026-12-23 12:29",
+          "reach": 47,
           "inter": 2
         }
       ]
@@ -411,7 +482,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1407105114906972",
       "fecha": "2026-10-05",
       "titulo": "Una cocina mirando al sur. En este proyecto, la cocina se orienta hacia una vista que vale",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/836752422_1407105081573642_7893210572775419513_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tMJ19YeISuMQ7kNvwHE8pWT&_nc_oc=Adpk5UhTlgWK9CIH8SNQdrJLEjtym_UqwGEZk2jJWXFIYMCIP0lMxHMv6N2zC6Gloj0&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQIEbLZoquJQpAU7F9rWpiTlujSo84IAgS_u85eJUqM7zq_3Ed5nbhrK4u4Ill7fhXU36aoQ2HFZ7A&oh=00_AQU-rBVgv1s2t8GS1DJkiMui8it3e192NC4lzzx-qAcryQ&oe=6B318062",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/836752422_1407105081573642_7893210572775419513_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tMJ19YeISuMQ7kNvwF4lO9r&_nc_oc=AdqzUGnBhYC0mBWMcUpsNIcnw4wffJqZlAGeU7aEULYoJkw0Ueaswi39were6MP8XQ8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQKRSImAwDG6pn4s5LRBE_j7SzFEtr6d8sNG9DjukPwo62dlJXlUL2zr6wXdNSvGa2LWt3SKPOi3Nw&oh=00_AQXFpecaY1bowOn12w8_C3mBL0BBJSP7_bqKDeN-HBiBjg&oe=6B31F0E2",
       "cover": "covers/110575521217018_1407105114906972.jpg",
       "reach": null,
       "likes": 0,
@@ -433,7 +504,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -446,7 +517,7 @@
       "permalink": "https://www.instagram.com/p/DdZIuGZCQ5v/",
       "fecha": "2026-09-17",
       "titulo": "Cuando el cliente confía en el color, las posibilidades se abren. La cocina está abierta a",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/809477300_1388310073453143_7254678488350406663_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sSJdzZ-YusQQ7kNvwF0pEzv&_nc_oc=Adqi4PNawD95QZV7MxZr8N4td3Xoz2vDxXqsfvz75_eG75_w81t7eLmy5NpstXiD1Ac&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWKjEZkJlpuYH81sc-tmV8HtUDttYeK_ZFaQHqAcQ4WIg&oe=6B3176DC",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/809477300_1388310073453143_7254678488350406663_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sSJdzZ-YusQQ7kNvwEyq_zo&_nc_oc=Adpjo0CjekNfqdyku5dUq4MBZ7qzTEE1vDTdSS5hDgjkG3k-otkyVfZI87O6KIWg1gU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVAk-03bxErXEz7T9bw7ZjqqQyYT17_2LO0OHRq29cpCg&oe=6B31E75C",
       "cover": "covers/18158836900505915.jpg",
       "reach": 72,
       "likes": 7,
@@ -469,7 +540,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 72,
           "inter": 7
         }
@@ -482,7 +553,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1390805883203562",
       "fecha": "2026-09-17",
       "titulo": "Cuando el cliente confía en el color, las posibilidades se abren. La cocina está abierta a",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/809477300_1388310073453143_7254678488350406663_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sSJdzZ-YusQQ7kNvwF0pEzv&_nc_oc=Adqi4PNawD95QZV7MxZr8N4td3Xoz2vDxXqsfvz75_eG75_w81t7eLmy5NpstXiD1Ac&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQK60GrDHok04szWSs99SybFFSfQ9VUqCqunVLxJKQ6QgludljUaS-fXeiE8_Phbms4fHOJV2_kFpA&oh=00_AQU3xmvB4-706yW2rC60rT6YQmLJxFBcnQ0KEDznjcVFrg&oe=6B3176DC",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/809477300_1388310073453143_7254678488350406663_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sSJdzZ-YusQQ7kNvwEyq_zo&_nc_oc=Adpjo0CjekNfqdyku5dUq4MBZ7qzTEE1vDTdSS5hDgjkG3k-otkyVfZI87O6KIWg1gU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQJm6v1gZzYM1x7u9RYK5Cj5TEs3Lb6bdTjf8fYfZm5pH7sAXtsn-8lunopcf2Wublfd2A9d7L1LCw&oh=00_AQWZOm3H6t742DMLnPRpAulNF93qcLC91ysRIqDJewmPig&oe=6B31E75C",
       "cover": "covers/110575521217018_1390805883203562.jpg",
       "reach": null,
       "likes": 0,
@@ -504,7 +575,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -517,7 +588,7 @@
       "permalink": "https://www.instagram.com/p/DdS_8QjIE_L/",
       "fecha": "2026-09-14",
       "titulo": "Su oferta no es una corazonada: es un cálculo. Hazlo tú primero. Plan de Potencial Persona",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/810996293_18089006192672876_8209294238796373528_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FS_3tskXafgQ7kNvwEAEpky&_nc_oc=AdrD-ahl2t6w-gtNp4vl95omR0Pa2aD0rc6Cg25APh0A4xd_MsMdzmCYvUfI0D978Ts&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWpB7YEIrbUJJRM5LcmXjOmx7kPELkls47T3UspFGmatQ&oe=6B318FFC",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/810996293_18089006192672876_8209294238796373528_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=FS_3tskXafgQ7kNvwE-qSkV&_nc_oc=Adq5dzCM_92BgBWX4jZbrMP8XjL4e-MFtArXWQB0SkBAieYIreTsIN6Gw6ZB68JRuus&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQWHVuDXpXO0HT2ffsxLt1qmWaCGmXuSwk0C4qP8rMQynQ&oe=6B32007C",
       "cover": "covers/17902882161572071.jpg",
       "reach": 17,
       "likes": 2,
@@ -540,7 +611,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 17,
           "inter": 2
         }
@@ -553,7 +624,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/1116841064187230",
       "fecha": "2026-09-14",
       "titulo": "Su oferta no es una corazonada: es un cálculo. Hazlo tú primero. Plan de Potencial Persona",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/808803453_1116840757520594_2617494242437804978_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sl_N1kyAH_gQ7kNvwHtTCQM&_nc_oc=AdqQ4nftmlJ1FGaCogtJcA0HQ9ngGqNAZSrA0ZpBaXWXuxsi2XZA_mRJvmH4Pr6ccVs&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJ-deXLT1-L3yOktPJGffayDKpRl3wxmTwALMsqY4kkohuDo4MOB3eeUAnT07YH6o65f8UA85NOZA&oh=00_AQV8jRN-gLymqjnsxidVcnM3ymn7gQnfhFWZwf4m3TiKwQ&oe=6B317CC5",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/808803453_1116840757520594_2617494242437804978_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sl_N1kyAH_gQ7kNvwFW5JuL&_nc_oc=AdpB423iWxR78kK23FCXPwjRYHdK2z57kYO8nW-7HmGZm3F9MtIubbxAgs50PAWBeC4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQIz_5AAmzgnHl6MCgn796lEmnWoNwf3TfFvfaDX4MTBcnrvOUk7txhhQJ16O7AERcR2TexGbT1Lgw&oh=00_AQVAu31OvXBnorIiTaR3wKh7wb55hv8nNx9_cBYQSuwVpg&oe=6B31ED45",
       "cover": "covers/103075448823440_1116841064187230.jpg",
       "reach": null,
       "likes": 0,
@@ -575,7 +646,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -588,7 +659,7 @@
       "permalink": "https://www.instagram.com/p/DdRhDl8EpGC/",
       "fecha": "2026-09-14",
       "titulo": "Armamos un cuestionario para responder algo que casi nadie tiene claro al empezar: cómo qu",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/801885730_1385019003782250_3919489974073921397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tp0cEjDPmRYQ7kNvwGj6vzp&_nc_oc=Ado3JqXaCTZjlZcqy1IoaBqG86QqLAPy_xe3xY_pixb1YGKnwsoo1UKSSXhYrANC5kc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU_E0wOHKMRnkElgKA4gkMHGrHqhgBCWFvM1XgBbEtRQQ&oe=6B317753",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/801885730_1385019003782250_3919489974073921397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tp0cEjDPmRYQ7kNvwF1FV3o&_nc_oc=AdosGEoz_A8KkEe19CUCbCnOr8djqgC9KXMzhzWJw1shWg81U3FNEwdXveILZne9wos&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXAp4WYtHws5cn9gWTNn6RJa9sG1EkdoWVrPKRU9OUG_g&oe=6B31E7D3",
       "cover": "covers/18135761866732698.jpg",
       "reach": 41,
       "likes": 5,
@@ -611,7 +682,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 41,
           "inter": 6
         }
@@ -624,7 +695,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1388322573451893",
       "fecha": "2026-09-14",
       "titulo": "Armamos un cuestionario para responder algo que casi nadie tiene claro al empezar: cómo qu",
-      "thumb": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/801885730_1385019003782250_3919489974073921397_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tp0cEjDPmRYQ7kNvwGj6vzp&_nc_oc=Ado3JqXaCTZjlZcqy1IoaBqG86QqLAPy_xe3xY_pixb1YGKnwsoo1UKSSXhYrANC5kc&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQJE8faDE1k8KXC9LYJSUfMRMMwl38eLNkdUb9Yzl9ikoP5hbLgEsoqvcxEfTd9bBARLqDJd5piyCw&oh=00_AQUZAhAD8IdOG314A01WMUGstuKOrWiTYPBexAQVIjibZQ&oe=6B317753",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/801885730_1385019003782250_3919489974073921397_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tp0cEjDPmRYQ7kNvwF1FV3o&_nc_oc=AdosGEoz_A8KkEe19CUCbCnOr8djqgC9KXMzhzWJw1shWg81U3FNEwdXveILZne9wos&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQInraaatJR4aOLj68NqI12OhHC6AwXBXVN0MnfTiJsR2HBRrSilM9dNUYwx6fHB4_OWRykt0T5qZw&oh=00_AQUcOyVkdXOR_bLsMHheEu1JI35ri5zqI_jlqGydNg-kjA&oe=6B31E7D3",
       "cover": "covers/110575521217018_1388322573451893.jpg",
       "reach": null,
       "likes": 0,
@@ -646,7 +717,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -659,7 +730,7 @@
       "permalink": "https://www.instagram.com/p/DdJk7DFjd2F/",
       "fecha": "2026-09-11",
       "titulo": "El concepto detrás de este espacio es traer el entorno al interior. Piso de mezquite y uso",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/801952286_1384063437211140_3712864950683372787_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0vKlz0OEwUMQ7kNvwE9dz7Y&_nc_oc=Ado4YOHaPG8traV8fUdI45YWc4l3KSPyoYZSJmHXZFf9pOhJGT3wB8zzs96AZEUYubk&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQX7qZhpGjQ_8hOeIDVpJlXbgCw6VO3m1O-4_eynOhI-KA&oe=6B31A26D",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/801952286_1384063437211140_3712864950683372787_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0vKlz0OEwUMQ7kNvwEwsy87&_nc_oc=AdoUukKQcBXr5K3AphXwPtDXlnVFeRWQMecqxlHszYu8Lo0anukXzPHknrYjdwzp_5Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW1N-bsvUnLnfioI4rrTTdlq8jNwaAeFSqysVSrD7QebA&oe=6B31DAAD",
       "cover": "covers/18161556232489980.jpg",
       "reach": 71,
       "likes": 9,
@@ -682,7 +753,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 71,
           "inter": 10
         }
@@ -695,7 +766,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1385721207045363",
       "fecha": "2026-09-11",
       "titulo": "El concepto detrás de este espacio es traer el entorno al interior. Piso de mezquite y uso",
-      "thumb": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/801952286_1384063437211140_3712864950683372787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0vKlz0OEwUMQ7kNvwE9dz7Y&_nc_oc=Ado4YOHaPG8traV8fUdI45YWc4l3KSPyoYZSJmHXZFf9pOhJGT3wB8zzs96AZEUYubk&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQImeUoPSHFJlaWiTDbwfqre_qEa5VfYm_GfQ0Ct-aFCIYw9Xu4kvDmacP3BOxRiO8DGOr8lK5lvUg&oh=00_AQVcTtoKWlFbofXBPniutPwVh1BfUBRJgPa7CQqDIcdCzQ&oe=6B31A26D",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/801952286_1384063437211140_3712864950683372787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0vKlz0OEwUMQ7kNvwEwsy87&_nc_oc=AdoUukKQcBXr5K3AphXwPtDXlnVFeRWQMecqxlHszYu8Lo0anukXzPHknrYjdwzp_5Y&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQLdRnwsW3X7Zqc2lRhH4xeVLqrWHEt-eVusFUZkbX5GshlqOekcKY7lRCLfskw4UwMpGKxfXWQyPg&oh=00_AQVaLZ33y1DgNrFWv3Ot0ojRHCHyfX68eAlzzgClMMrNSQ&oe=6B31DAAD",
       "cover": "covers/110575521217018_1385721207045363.jpg",
       "reach": null,
       "likes": 0,
@@ -717,7 +788,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -730,9 +801,9 @@
       "permalink": "https://www.instagram.com/p/DdEbX_ojC2D/",
       "fecha": "2026-09-09",
       "titulo": "Esta roca es parte del cerro y estaba en el terreno desde antes del proyecto. Podíamos cer",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/801220455_1383605783923572_2947929306211276593_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=myWZoD_UCcsQ7kNvwFeyqWn&_nc_oc=AdrdNjOwiiCs_ikRSnuAL7PfdnVRVEt1WyLR1b60JJf_1JLJna7__nYX29s5KKhAU9E&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXmA1F-J2aSl0FaI8v9ZKS1WVIQaOZ7PU7dKEI6naOQtA&oe=6B3192EE",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/801220455_1383605783923572_2947929306211276593_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=myWZoD_UCcsQ7kNvwEHlXGJ&_nc_oc=AdoR6JcJIjItIjwde6xpvHzTo4Xg7kbjnO1t95Qt6iB1UqQcDvbiE8s7HOWqrlxA3g8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUAF1oNRtU5VD9LczbG4PrhJy0RoSW2nlw5ZPhtxTekhQ&oe=6B32036E",
       "cover": "covers/18046863398811089.jpg",
-      "reach": 205,
+      "reach": 206,
       "likes": 19,
       "comments": 1,
       "shares": 1,
@@ -745,7 +816,7 @@
       "reach_follower": null,
       "reach_nonfollower": null,
       "interacciones": 21,
-      "er": 10.24,
+      "er": 10.19,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -753,8 +824,8 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 205,
+          "t": "2026-12-23 12:29",
+          "reach": 206,
           "inter": 21
         }
       ]
@@ -766,7 +837,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1383999543884196",
       "fecha": "2026-09-09",
       "titulo": "Esta roca es parte del cerro y estaba en el terreno desde antes del proyecto. Podíamos cer",
-      "thumb": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/801641447_1383605360590281_3124918712284419048_n.jpg?stp=cp1_dst-jpg_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=icoXRY5kpgIQ7kNvwHnh29H&_nc_oc=Adrb7rs2zwC6R4dpOyt5l895aF1cyDZLww2797ITz8Z-zUeioCdFrtbDZDUftpE2T7Y&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQKI2yCDOn0TIBVxJ9nrHoxBrt_K3IQzs8gh1DAv-O_nDLgDUdf7v04LcBMYqds5uwa-PKw0YUPxzg&oh=00_AQVsr1oxGiUpzWJ1FZxTUkUI3hBCD5_1KDeeCxYf7BKAFg&oe=6B31A42F",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/801641447_1383605360590281_3124918712284419048_n.jpg?stp=cp1_dst-jpg_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=icoXRY5kpgIQ7kNvwEHgxYY&_nc_oc=AdoaYJSl0o2bml_ieBYY_Ybii0UQNrjFryO7PZepP7YLbHHCCyk1Px4PegoVGQ3duog&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQLC4Ju6kbD3fBGWg0TysK_6P27U8-4QeVmrwl8q1v96VFynFWr4hSWjs_dRY-0xy4TD0755Jk87TA&oh=00_AQU3j4jRRDDaeChMdXR_ocbCXS_38HdyDvqWhxdrCJVShQ&oe=6B31DC6F",
       "cover": "covers/110575521217018_1383999543884196.jpg",
       "reach": null,
       "likes": 0,
@@ -788,7 +859,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -801,9 +872,9 @@
       "permalink": "https://www.instagram.com/p/Dc44phuDV71/",
       "fecha": "2026-09-04",
       "titulo": "Sistemas pasivos en acción. Creación de sombras, y ventilación cruzada para confort climát",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/795808118_17947316196285298_3922382096000575430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RGZwIM1PJuQQ7kNvwGk3V1j&_nc_oc=Ado8sVsS8wRR3wnLwK4_G6niyn6RiQDL2VNkjnAiOX1VOnLtB_Fqbi9n7yo3jxrdhMM&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUfy56RqDWzyfcTedugdg2F7bLX9VbBfi8rp9k2QNMknQ&oe=6B318E80",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/795808118_17947316196285298_3922382096000575430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RGZwIM1PJuQQ7kNvwG8x8E2&_nc_oc=AdpQnEokgJHQSrdkFumTknn3X3k3aq8r7gDEWE1owZKbuzlsdSBRo9ygznGj8BjIeD0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWxRsol11_4myHwYLE8obwui8nAPU_bjZnp_9-vd5WIlA&oe=6B31FF00",
       "cover": "covers/18025734002692980.jpg",
-      "reach": 63,
+      "reach": 64,
       "likes": 5,
       "comments": 0,
       "shares": 0,
@@ -816,7 +887,7 @@
       "reach_follower": null,
       "reach_nonfollower": null,
       "interacciones": 5,
-      "er": 7.94,
+      "er": 7.81,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -824,8 +895,8 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 63,
+          "t": "2026-12-23 12:29",
+          "reach": 64,
           "inter": 5
         }
       ]
@@ -837,7 +908,7 @@
       "permalink": "https://www.instagram.com/p/Dc0Ao2ZDqM4/",
       "fecha": "2026-09-02",
       "titulo": "No es que no te decidas.",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/792863660_18087245648672876_5758372857509445158_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ADbonpqWmo4Q7kNvwF6URpK&_nc_oc=AdrEthRa876Dtl90mJStfkXiQP_qgBT1-zgp6oRo3Jtd5WljhfjJcOXNZbBcdLG1nNk&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVy0nMqTHFQkVZ-8rmcdqvsb0mccfwHYbS-I5T_y8jNIg&oe=6B31A092",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/792863660_18087245648672876_5758372857509445158_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=ADbonpqWmo4Q7kNvwFw7-JR&_nc_oc=AdoC9XccaYcXc276VYbwXkU2KFaMnlY3T2k5PTOnlZ-P6oTRBVWzpaW65tVgrJU5T_Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQVUD_AQPDXJBETv_Fh3ngE59M3_FoSarp6c_FVl0GeuQw&oe=6B31D8D2",
       "cover": "covers/18114808762751480.jpg",
       "reach": 15,
       "likes": 2,
@@ -860,7 +931,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 15,
           "inter": 3
         }
@@ -873,7 +944,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/1106450158559654",
       "fecha": "2026-09-02",
       "titulo": "No es que no te decidas.",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/792206844_1106449675226369_1203670196943754211_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p3vJnhhRRzEQ7kNvwHiaZq3&_nc_oc=AdoBAlI0QmPWFKI7HzOxti8UySOKOcIbkVETnCsklTVKRe6rnpqxvhkvksy7Xct68r4&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJ_6H1EBzqd3N6HBhzCOCPlz883GP-IEWMWnBcf6AiW0FauEv9scIHNNujXroKAD_sniemEAIHJ_w&oh=00_AQUN-_IFEfm_7zo0NuowmVTA89072wtVhElsGPlwetjWBQ&oe=6B3195CF",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/792206844_1106449675226369_1203670196943754211_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p3vJnhhRRzEQ7kNvwEjfYiz&_nc_oc=AdpI3MB3Ell58-xiNjFMXCTObb458oOOrkHlCsPE-3-2bGSRh0YBXZjbr4xKDd2POqY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQIIT8lV2p7HWZHOOz2LfdLCvVCm3KYZLcIKM7hzfoyQ8zWdzlKnb8Bscy5LSYf7btCzn-7wFyP_7w&oh=00_AQXmefiqNhC28Kf4DsEsqgflD9PYUiz6VO0o2ULZl46ObQ&oe=6B32064F",
       "cover": "covers/103075448823440_1106450158559654.jpg",
       "reach": null,
       "likes": 0,
@@ -895,7 +966,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -908,7 +979,7 @@
       "permalink": "https://www.instagram.com/reel/DcpTY8kiRb2/",
       "fecha": "2026-08-29",
       "titulo": "Casi toda familia tiene un terreno",
-      "thumb": "https://scontent-dfw6-2.cdninstagram.com/v/t51.71878-15/788014444_1201837758826193_2185232438476736288_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QRAhGuxFAhsQ7kNvwEt0a8-&_nc_oc=Ado1yu8goyuoNxfAyrkcyqK74bHgU1vY9w7dIKaeA0AOnX1361IN4aOFPzS8JCGamGs&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQJ81gIiXWMIa_3OIJA34K-sfhoVRGWAvMeP3VrSexPvhiP-VWBRcnmGn03L1QMztI6kvVBjOrxuOQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVlL9OSYURQg4aAQhBY3PO7gq0WdOfHN6FkBpwsPnV1GA&oe=6B319D86",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/788014444_1201837758826193_2185232438476736288_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=QRAhGuxFAhsQ7kNvwEe3oSI&_nc_oc=AdrZ4XTl6rtYLMwne9A3PXyyEwuaHi1yN8QGvJKpJVgRFuOq0-gZr-c-dezOh_6ShqI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQL2yGsXJdsXH5OadL67ckLA3_Qz2HedPM3FwvFCizX8EWTS3cthNz8i0pQOs7q4Zng9yMUtMOqh6g&_nc_ct=FQQlBhUILDwVChUKAAAA&oh=00_AQVirG4nGyI8Q8Y0tCnAAZtUkmNsLKO7-npnu4O-pv2AKw&oe=6B320E06",
       "cover": "covers/18440830471121351.jpg",
       "reach": 63,
       "likes": 3,
@@ -931,7 +1002,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 63,
           "inter": 4
         }
@@ -944,7 +1015,7 @@
       "permalink": "https://www.facebook.com/reel/1048401544642901/",
       "fecha": "2026-08-29",
       "titulo": "Casi toda familia tiene un terreno",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/788924169_1653110852913324_2444958612473482083_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=dDBBZvYfIGEQ7kNvwGW5kZ1&_nc_oc=AdqYOKCFY7tie83oXP8YtUFWB6MDauuAXTwwfUZP2746bReqIWpzrPkVRAM7M9mHcFc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKv3wSD_ooxyRFGxCDGE2aNKGayaK73D1v9Nee92hCHn6g0gwfeifg83QVgC-IqcIQ4s3h-IXByuw&oh=00_AQUhGt6v94uwzIKqKPPBhdJXUL0UEAMGIVAf9qhqWhzfaA&oe=6B319790",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/788924169_1653110852913324_2444958612473482083_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=dDBBZvYfIGEQ7kNvwE7-fIz&_nc_oc=AdoRPiclWKIoo11OH3mtNzgCPxO2nv5Y5dP_7KR0BR47hVM3rO6WRentipChlavnlH4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJWMasLsVtrcHLrHiNimUZGloSeXifbCnj7VYLYAP4kdk5bhRv6qed5gKIvcc0S77LwXCLFNxTtow&oh=00_AQVvIJJOVMNiA6vuL9pMcEL4CSXDENEZMslcvyFKl6DO5Q&oe=6B320810",
       "cover": "covers/103075448823440_1102852155586121.jpg",
       "reach": null,
       "likes": 0,
@@ -966,7 +1037,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -979,9 +1050,9 @@
       "permalink": "https://www.instagram.com/p/DcjrECakyvR/",
       "fecha": "2026-08-27",
       "titulo": "Diseñar para una marca es distinto a diseñar una casa.",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/785214315_1373315728285911_1616250485868815899_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ebK8m0BdLboQ7kNvwG6hFN9&_nc_oc=AdqBmage7_K_HtEAcAeOGj3kWkjlAwCrtaBbcNQU11lUKgizO9H-8n0jaFj627gEUqE&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU1y5DgiLsVSUA5E-yep1RfFfVOSV5ppFHFsWVsMDCJKA&oe=6B31A1CE",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/785214315_1373315728285911_1616250485868815899_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ebK8m0BdLboQ7kNvwFtpi1d&_nc_oc=AdrfavOgCOTrhL9lvVXEhVzNsBNc4rG7_Uwtlzgx5TivoqRGT8Vi1mvPvWK_tmf7sWg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVFsz3xRJd_2ev3ZcND65xSrB8oozfxeN8hBWdVlPud5Q&oe=6B31DA0E",
       "cover": "covers/18132702718711779.jpg",
-      "reach": 251,
+      "reach": 252,
       "likes": 9,
       "comments": 2,
       "shares": 2,
@@ -994,7 +1065,7 @@
       "reach_follower": null,
       "reach_nonfollower": null,
       "interacciones": 14,
-      "er": 5.58,
+      "er": 5.56,
       "save_rate": 0.0,
       "cuenta": "aurum",
       "cuenta_nombre": "Aurum Arquitectos",
@@ -1002,8 +1073,8 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": 251,
+          "t": "2026-12-23 12:29",
+          "reach": 252,
           "inter": 14
         }
       ]
@@ -1015,7 +1086,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1373315914952559",
       "fecha": "2026-08-27",
       "titulo": "Diseñar para una marca es distinto a diseñar una casa.",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/785214315_1373315728285911_1616250485868815899_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ebK8m0BdLboQ7kNvwG6hFN9&_nc_oc=AdqBmage7_K_HtEAcAeOGj3kWkjlAwCrtaBbcNQU11lUKgizO9H-8n0jaFj627gEUqE&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQKeDUsfgde3j5VNl5L7fny4AaW-IZppaDTbj2vRdvSJTmcSmLHt5AibeXvfGiK4xCXm6dXXsOi6mg&oh=00_AQXQrYJE9JTObOctt9ya0NZmK4XTh1qSR250-6RRU6AIkA&oe=6B31A1CE",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/785214315_1373315728285911_1616250485868815899_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ebK8m0BdLboQ7kNvwFtpi1d&_nc_oc=AdrfavOgCOTrhL9lvVXEhVzNsBNc4rG7_Uwtlzgx5TivoqRGT8Vi1mvPvWK_tmf7sWg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQLI88b9WhUTUUbRurOBL4UW_iH7FZtVzknsse1AeX2ipJIs8SkWuKXDQLysbr90AXdi2rk7Tana9g&oh=00_AQVO0c5kMraBeGD_fb2MPMTmHSJpoWbmGhnprQuf-mgTjA&oe=6B31DA0E",
       "cover": "covers/110575521217018_1373315914952559.jpg",
       "reach": null,
       "likes": 0,
@@ -1037,7 +1108,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1050,7 +1121,7 @@
       "permalink": "https://www.instagram.com/reel/DboskQogVy1/",
       "fecha": "2026-08-04",
       "titulo": "En cada familia con terreno hay dos bandos: el del «¿y si sí?» y el del «¿y si no?».",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/767388294_1026184996783819_2963084538772798848_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hliuwVaJj5cQ7kNvwECJn9w&_nc_oc=AdqqTQGTjr7lVtj6wPDI9hCcv_KqQAsPYS-9p1pD-cIAfTzwzwRANmS5VInezqR0EXM&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQLnQqlc-mzC22O1T2TcXm7hds46VhrRB_EvXzFjkiYMIOc0vJ6kXLIfA5mn5_0avilPhFbvfQ3WmQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVuncg6R0bsfIA9MI5ZfqoLxDBDlc86Tg8zkJWTiqA5BQ&oe=6B318EBD",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/767388294_1026184996783819_2963084538772798848_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=hliuwVaJj5cQ7kNvwGuGhLi&_nc_oc=AdoAZm9y5ABxamu7Y81h28zBrQWatFA-aNYWtcuLZlZ2KiWDK0a_MKIWiJtbpIJcmTk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQImAzL-wh5GzV6V_nkwJ6j-LOZf81kZyyqJW4mc5F0tXBuHrJlZAz4GyeNiT4il_yldSG4SFTnfdQ&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQURMltNNuVd82ixO3xbHHdltpdtFtyt7SwQzoTScdmJpw&oe=6B31FF3D",
       "cover": "covers/17966634474135230.jpg",
       "reach": 135,
       "likes": 4,
@@ -1073,7 +1144,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 135,
           "inter": 5
         }
@@ -1086,7 +1157,7 @@
       "permalink": "https://www.facebook.com/reel/1588337312682045/",
       "fecha": "2026-08-04",
       "titulo": "En cada familia con terreno hay dos bandos: el del «¿y si sí?» y el del «¿y si no?».",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t15.5256-10/765007852_1733255664649950_300374113737877929_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=i_renEUD3EEQ7kNvwGcBuJB&_nc_oc=AdomkTrI2tqZ9rstV0Qn4anPK9Z_fMa1qD_bsl9vcxZ2fCcHLehOqP3gAyIWZLnHR4M&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQIKfMgnsseaq5_RpzwK50M4Lt-HE-N9Ko-azLMyWsRhXw1JJ21P2oWBPD1OMdZjo6DCQd_09O5aCg&oh=00_AQV-DH5wKzI7Ll0WMju-RHi887cQv0goaQtzPrLjaDVUWQ&oe=6B31709D",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/765007852_1733255664649950_300374113737877929_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=i_renEUD3EEQ7kNvwF9bRds&_nc_oc=Adq8zmW7NqVywboOiSLld2CE1ghAQYf1OS6Ha1YAJ_IuLJ8X8uybkzlCdU3m15o4dTk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLzEUFqC73PPyVepSU7AhvcHF3ZZvn5eJw1e6TAt2aj4nLAlBDX2_7RSIQlkFz1Z-kktNnsakiuUg&oh=00_AQUIoJOu-vHDPwMhpvr8bE8zGWK8fothQF4aM7DuSKUETg&oe=6B31E11D",
       "cover": "covers/103075448823440_1081306717740665.jpg",
       "reach": null,
       "likes": 0,
@@ -1108,7 +1179,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1121,7 +1192,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1918468226206014?substory_index=1918468226206014",
       "fecha": "2026-08-04",
       "titulo": "",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/764711810_1353679670249517_9184901178909095008_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=bovaexAkuVsQ7kNvwFO6BDB&_nc_oc=Adro4bgf8XjskIWZEjRv27A9G-Az-siFvzzXifJ9FMD8YLyfBwNSKQttqCjhZa5IeWk&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQJhs-ht24KnnBqoHV5WgIyO1I6Da8b3HcvEm9dy1-3C71Y9tOPMa7gS-ZYI3ep2Mq7zIzN7HPy3jg&oh=00_AQUtx2d83RydwufaT_zMgRBG8a73Woq_Y0Hc36pTzvSHZQ&oe=6B3171F5",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/764711810_1353679670249517_9184901178909095008_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=bovaexAkuVsQ7kNvwFzIoNZ&_nc_oc=AdoNyty3OD3-Q03LyZL1HpLsSqjVAqGLV7KejMVS5ikFRJs5YoROtTmGOGCiEQTQoYk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQJR3bk0xUYB4xgQdDbsdsssXIcqH_7oMoDtULuvHlcUN16EXLHYkl4aQTw38zOBX65xWnyaA2FSow&oh=00_AQXD503FaLFxK2uadGxCRApm9TZSXTr50M1AnY5t9QT2PA&oe=6B31E275",
       "cover": "covers/110575521217018_1918468226206014.jpg",
       "reach": null,
       "likes": 0,
@@ -1143,7 +1214,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1156,7 +1227,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1353464733604344",
       "fecha": "2026-08-04",
       "titulo": "¿Cómo vives tu espacio? Cada decisión de diseño se basa en lo que hace a tu familia especi",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/762903741_1352986276985523_5931491306628228799_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Ow4HdhLOCt0Q7kNvwHzqYbM&_nc_oc=AdrISP-um_e777GeyG3stIbuCBzrlLttSw9f6dGV4Y5ZUZU8yKTr4jxp9Mz5kCg2gFM&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQK-Eg24VtF_eBYpF1YeYfjc5e-2mLrTbmBQWeEJmG3bBMPu1-DnCuIgQ0RXbWzQeyY66Zb6np8HvA&oh=00_AQXYga19qZNroYllAXuDLadOA9JUzWdYINf81PbEpxk-ew&oe=6B31A434",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/762903741_1352986276985523_5931491306628228799_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Ow4HdhLOCt0Q7kNvwFDLCO1&_nc_oc=AdrVcgw_1fP0EM0R9SQXkeGOCNgEuZ_ofmdCulvfLsWU54RmN5Jqmwi3cGRZpSZiXO8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQLl5sdeRh1BB1tmSM4KA6shZi9hqc7uwR2iJIQk37oVSMEW-Ss04_W-aup1hiYBDo2UTcZBiLSrqA&oh=00_AQUEe7HSa_mbSeOSmaF21NuBUl0__62WbE9Erh-xk2ok2A&oe=6B31DC74",
       "cover": "covers/110575521217018_1353464733604344.jpg",
       "reach": null,
       "likes": 0,
@@ -1178,7 +1249,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1191,7 +1262,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1353030286981122",
       "fecha": "2026-08-03",
       "titulo": "La arquitectura también se siente.",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/763226299_1352985163652301_7350098262087288609_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-1fUXFlnNOMQ7kNvwFDSCT1&_nc_oc=AdrSSH8xUUiP1xpEReieneRKhxAS0ZGSYZtkrP95J5DyBH-MFg-K-pyfKNQqNRbG4f4&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQItCGBWtfdEaQTBEwTl2xSBPX4IR5BsE-R4c033OM3-dSxZMTOKjQuypJ7U3x4b0i0LsQlTSrAgZA&oh=00_AQUZJCBrNuG_AN8VprrF-HmhONQgJ4yMBobtFcyAHR2u4g&oe=6B317873",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/763226299_1352985163652301_7350098262087288609_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-1fUXFlnNOMQ7kNvwFtzVRE&_nc_oc=AdpAJ_U3w6ZnAmKL5hxlXF5YLdBv12ZxvWdqLnvoGQsoKowYNvWGutQogkDQFfX7D4Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQIJn_evNfLT3DlHws_X6NutKshIeQAMdMZ_ZKM_39eNaUlo4rN8htTauomE39WdvtIt4tgIYpf5Kw&oh=00_AQXpkHq6USVI6bbjX6Y5Vxz9xXJ3DU1_kQ-KqbmGi72Ojw&oe=6B31E8F3",
       "cover": "covers/110575521217018_1353030286981122.jpg",
       "reach": null,
       "likes": 0,
@@ -1213,7 +1284,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1226,7 +1297,7 @@
       "permalink": "https://www.facebook.com/1353047113646106/posts/1352967243654093",
       "fecha": "2026-08-03",
       "titulo": "Proyecto residencial diseñado desde el terreno y la experiencia diaria de vivir un espacio",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/763318660_1352967190320765_8661455986610538380_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6apuMwI7gCMQ7kNvwGDpJHN&_nc_oc=AdpBHwIzDWiG9LbPhD-mrn1Prf58UI9nk5iBhfyzAXm9MpDW0S6nMMBMHXmQhB_OQ3E&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=1IH0qxeDnRR6sshIZtB9dg&_nc_tpa=Q5bMBQIMXXe45oko__AoNtMLS2KMC4Ts-JQC-uqY5DzZlfwkvBFMWLBiJYpOpCpBRHkmuTmxgHxi7orP5A&oh=00_AQU-iMOefU2Nt9bva8SLiAYIdic9N1QCRSJpSYb4Eaf2og&oe=6B3181C4",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/763318660_1352967190320765_8661455986610538380_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6apuMwI7gCMQ7kNvwG8YGiD&_nc_oc=Adp0ZcdvHUtWku2t2awnaA1ZcTnU7VganvDGVweH5Ej33UiuK1qbqFbTKObTI2cA5Ck&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=RGUqP1BgCwrh5cYOTUNdZw&_nc_tpa=Q5bMBQIETalUPxZmcOlAANiUFVb8whW12Gi3Zf4T1p2RTLBRkwLSthxDBC8XlqHwL1DxT66ixfFtBKbR4w&oh=00_AQW4tKozmCAIXdDhl1w7uHYB9a_thuvVEw0FlPow7-3KPw&oe=6B31F244",
       "cover": "covers/110575521217018_1352967243654093.jpg",
       "reach": null,
       "likes": 0,
@@ -1248,7 +1319,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1261,7 +1332,7 @@
       "permalink": "https://www.instagram.com/p/DbT1Al6Gdfc/",
       "fecha": "2026-07-27",
       "titulo": "Si ya te ofrecieron por tu terreno, tuviste razón en no contestar de inmediato.",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t39.30808-6/757331141_1073535645184439_1425165073915939983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kmZkKQZTXjQQ7kNvwEYlrb3&_nc_oc=Adp20DnIob5uRXj_zk-Ua7eezDVHZzY7_RdBsjcLu2ptCVZ_isA1d2hzOsmSo6p-91Y&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWWepgOInN3s_2i8roNqjWF-HaZiOMr6X5Dh4ssOr98LA&oe=6B31844F",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/757331141_1073535645184439_1425165073915939983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=kmZkKQZTXjQQ7kNvwEZptgz&_nc_oc=Adqf9z0LkTnTG_PFQMWqDEDsqUherG0m9sPym12vG4I113K0Y7MbkZ2DHHMwIiPDUcs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQXLxOYHiXr7bG0aEc4fNmE-q-IplCITVSPtw1jQs4O-ow&oe=6B31F4CF",
       "cover": "covers/18107732636047488.jpg",
       "reach": 15,
       "likes": 3,
@@ -1284,7 +1355,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 15,
           "inter": 4
         }
@@ -1297,7 +1368,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/1074294318441905",
       "fecha": "2026-07-27",
       "titulo": "Si alguien ya te ofreció por tu terreno, tuviste razón en no contestar de inmediato.",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/757331141_1073535645184439_1425165073915939983_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kmZkKQZTXjQQ7kNvwEYlrb3&_nc_oc=Adp20DnIob5uRXj_zk-Ua7eezDVHZzY7_RdBsjcLu2ptCVZ_isA1d2hzOsmSo6p-91Y&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQIwiXFz9_Eo29XxQKoHpYXXQOWP5g3xEoARKlsNPCSfuQJoc24b8Ce47RDRO3EFl_eZiM-HPLnpzQ&oh=00_AQWGbCGtr8ghMCsnxBCTJqWK7FbohYz_WqCgRwrg56eWCw&oe=6B31844F",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/757331141_1073535645184439_1425165073915939983_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kmZkKQZTXjQQ7kNvwEZptgz&_nc_oc=Adqf9z0LkTnTG_PFQMWqDEDsqUherG0m9sPym12vG4I113K0Y7MbkZ2DHHMwIiPDUcs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLRalYXO7R_BTGXJUlTnyrpt05yLZX3jTNSqwZGC1nqnAZp9CKE35Z6qX_N3c1SbOkbp61dg5PWQQ&oh=00_AQU57iYBlEcrHbu13xHjHbkk4DOkbqsD0y_hKQtzi2zrkQ&oe=6B31F4CF",
       "cover": "covers/103075448823440_1074294318441905.jpg",
       "reach": null,
       "likes": 0,
@@ -1319,7 +1390,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -1332,7 +1403,7 @@
       "permalink": "https://www.instagram.com/reel/DaxtXikh3a_/",
       "fecha": "2026-07-14",
       "titulo": "En Aurum también hacemos espacios comerciales.",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/746745167_1583858993297293_7100965485197668126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VT2-7TaSjwAQ7kNvwEsEvrr&_nc_oc=AdoQqAeFHuWrhcCXhL28qh-6w8LVCfaIvOOA8H3qZ-sT9hS252sX479NVKCRlxV8qv4&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_tpa=Q5bMBQJ8hXtrVvwjnLrGyS9LyIXZRc7g4qRoaFOCs4_hEGIAA1wcq1OaQCZPmg8nhTNEUfCcsqWEWeMhnQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVJivLZitaTv7nsdexFtkAKwNACvNnxv06aohdeMjKl3w&oe=6B3173BE",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/746745167_1583858993297293_7100965485197668126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VT2-7TaSjwAQ7kNvwHrAL2u&_nc_oc=Adpn2z4EWoAqaUj9aOmxNkEM7t-JYVZkBQtNuOpAUBJOHtQyQHIRzTLpJT23g_mNeK8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_tpa=Q5bMBQJ_PkFUrRdEqzoD5SykFOeS2J2r5yhSvTV5voe30e_UGlZd2-lfLS14kBcBCTvfBdepbirk1DTilw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVvA8_7MIqUIo0jxVs3c5zY5-f74JnzwztqMHpL5IrXgg&oe=6B31E43E",
       "cover": "covers/17890524651393940.jpg",
       "reach": 171,
       "likes": 4,
@@ -1355,7 +1426,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 171,
           "inter": 4
         }
@@ -1368,7 +1439,7 @@
       "permalink": "https://www.instagram.com/reel/DaTh_VeMOr1/",
       "fecha": "2026-07-02",
       "titulo": "No dejes tu idea de desarrollo en el olvido, en Yodesarrollo estudiamos la vialidad de tu ",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/733330344_18077698850672876_2552051316712834833_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4cA5InqRByoQ7kNvwEkwddk&_nc_oc=AdpYAOYe2VdrQzeW3i_m2WbSCHbR5uX2WabuKbDDY0Nehcuna_glEysp8tcO8xwsg40&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQI4Jt9lDOZgB7jpbRpcKV1XBlQoUugvl2-sPshAAZLLa2TISalhLlDMjGvKFb19GspfG1bzC7lUkw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVaMRpdcrMPVkZdJLvurnhkF48LU02X1uN95hcWyI55Bg&oe=6B3184F5",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/733330344_18077698850672876_2552051316712834833_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=4cA5InqRByoQ7kNvwFbMGqg&_nc_oc=AdqpozP7diJZCrkk6nWstwXck0zESn1hY17_AW9-24oyFCRxy18nRoYyedhMx-fSlFc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQJpYQ6XNiLxSxzluX31gPA9PSmWONKAq3r1Fg22KDYUuGyVxY44WchhqzaChYKFUc9A1BT_oVqpXw&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQW_SHj19Hu_k5ydy9tpvvuRGsIs9YlW6hBCmncmE3DQWg&oe=6B31F575",
       "cover": "covers/17889525945569175.jpg",
       "reach": 158,
       "likes": 11,
@@ -1391,7 +1462,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 158,
           "inter": 16
         }
@@ -1404,7 +1475,7 @@
       "permalink": "https://www.facebook.com/reel/991143690411878/",
       "fecha": "2026-07-02",
       "titulo": "No dejes tu idea de desarrollo en el olvido, en Yodesarrollo estudiamos la vialidad de tu ",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-10/732435593_18077698298672876_2747023425188430239_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=aDOlrbbNkd4Q7kNvwHVnmRP&_nc_oc=AdoC0Mk0BI3Bm-B1IHlmb4XcNnMcnnztoCLE1r4smuUJZiXSOnNunpCgJIzOlkMLRJw&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKfRUYf11BuUPrz5O_q-ATpFfn56SqwK27PDidORBm9WiInbunmjYjAiU3UbF9fDzlFpsMIQDxpKg&oh=00_AQVftFhE-PoGPXLHHJadbOpnm6dvqf8jeTCQD0wAo9MWBg&oe=6B3179C4",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-10/732435593_18077698298672876_2747023425188430239_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=aDOlrbbNkd4Q7kNvwHEOipT&_nc_oc=AdoCxXynSLdj81mTdyl86KzGU1mkt8XnKaiOCvi8hbucdlV9CJpXZyq1ODIKsb41PVE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKKDGNCYZXolJF38hJ--sb2asw0JQrTQIx4Tm1gc9eUPXgW09vuLoG75L7z6y7LzJ_kYnqZx4o6LQ&oh=00_AQWG42ogrId6j97n-Dxiz5SwR394sEDIZK-fbVbRkUvonA&oe=6B31EA44",
       "cover": "covers/103075448823440_1053765810494756.jpg",
       "reach": null,
       "likes": 0,
@@ -1426,7 +1497,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -1439,7 +1510,7 @@
       "permalink": "https://www.instagram.com/reel/DaIzYVsswLw/",
       "fecha": "2026-06-28",
       "titulo": "¿Qué es el Plan Potencial Personalizado?",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/731022987_18077057057672876_9102535282404027773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EJQZtE15rtAQ7kNvwGxmgrU&_nc_oc=AdpGDzrx5de_nfYPi02d5gU8eFfy80TVixKvfxfuTh7SE0B5KGBMua1W0PVEnB4fnn4&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQLdidyJG3lmm2vCvahxDCOn_uY3UX_0Vq1aPQhpxW202KnMXBnjmZ9exc_3hEAayUfk9m_0TIFOBg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWnI5V8sVqGU_5MrrjNTMJXvV5d-kKys7oZ0Nuxt1c-6A&oe=6B3187CE",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/731022987_18077057057672876_9102535282404027773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=EJQZtE15rtAQ7kNvwEN1xHE&_nc_oc=AdqBde_6e8ejr74jfci1lTFPu5j2j_yN7O4mm7CnOceHOSuBpnij4IuD9AIy-PMNnLE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQK7piRPt8SIVPLFrLU0ONlFLcWcJgn0k6CHvsDx1492DMmpfttNsrc8UMXdkkST-ydl-iMfrQO8eg&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQUT9sm02YhsfTxcKFeKUK6f3pTIUSqbx7lFHbo_r5Df-A&oe=6B31F84E",
       "cover": "covers/18071719469352654.jpg",
       "reach": 176,
       "likes": 13,
@@ -1462,7 +1533,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 176,
           "inter": 17
         }
@@ -1475,7 +1546,7 @@
       "permalink": "https://www.facebook.com/reel/1405116274864839/",
       "fecha": "2026-06-28",
       "titulo": "¿Qué es el Plan Potencial Personalizado?",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-10/731022987_18077057057672876_9102535282404027773_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=EJQZtE15rtAQ7kNvwGxmgrU&_nc_oc=AdpGDzrx5de_nfYPi02d5gU8eFfy80TVixKvfxfuTh7SE0B5KGBMua1W0PVEnB4fnn4&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJvjUNc9nulKVMqRguRLE1LUB00gPoHB1Y6rk5rKAyFStcUjIR-p2luJkQ-9KP1FcBGCC4C7EK1rA&oh=00_AQXimcusqk-07D_FRx4u1Eo1hJnOIySQ5WD9RW0of_wBzA&oe=6B31929E",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-10/731022987_18077057057672876_9102535282404027773_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=EJQZtE15rtAQ7kNvwEN1xHE&_nc_oc=AdqBde_6e8ejr74jfci1lTFPu5j2j_yN7O4mm7CnOceHOSuBpnij4IuD9AIy-PMNnLE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKdk8iSbiSXNActq3H1mntCe-rhQLUH2NqQqr_CeuFsjxlRv6KUl4CScYBQK520oBoIvyLplZ5CIg&oh=00_AQUmpdlxME-9Nyy6ut-MKWZKSnptUDYUPADZi0uF6KienQ&oe=6B32031E",
       "cover": "covers/103075448823440_1050157917522212.jpg",
       "reach": null,
       "likes": 1,
@@ -1497,7 +1568,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 2
         }
@@ -1510,7 +1581,7 @@
       "permalink": "https://www.instagram.com/reel/DaECMuOsXer/",
       "fecha": "2026-06-26",
       "titulo": "Bienvenidos a YoDesarollo 🏠",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/731580348_18076758197672876_6133050676008644844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3YzzoxTQbKYQ7kNvwF_cHTj&_nc_oc=AdqNPh0aOvWXWmq-uw1s2eHpVvW2NuVTUEWvjaEIxqgXmVicR7em5GZf53A_K_sTiIw&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQLW5nELWKnFWdgZ0IWpmV7q80WgT35N0P5fw6Q4AESM2LbCW9DNsVtXQyCww-VSlL1hkr8gxd5-Wg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVqWCBCHbFS-eGuNhvP_HsX1ALLWUWWQ1knO40yK9xWqQ&oe=6B319E18",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/731580348_18076758197672876_6133050676008644844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=3YzzoxTQbKYQ7kNvwHole6l&_nc_oc=Adpm-wXQ7pDsh4PHixwc4V9d40mkogVVA0bN2kVPOd-NRMVcGbdEf_VyHJlWyN6X_t8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQI9OPKTiHb2JTW_PBCJLlhFa6PEiCh90B-r_kOCdZdFRGGnCSX1IrW8jOri3-AAF7ccTCIhACrIcw&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQV9l1TXkN_5oymYySvbXePosO2P9rMbMerDW5MGSkSVHA&oe=6B320E98",
       "cover": "covers/18018117722892425.jpg",
       "reach": 136,
       "likes": 13,
@@ -1533,7 +1604,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 136,
           "inter": 15
         }
@@ -1546,7 +1617,7 @@
       "permalink": "https://www.facebook.com/reel/1036354295635543/",
       "fecha": "2026-06-26",
       "titulo": "Bienvenidos a YoDesarollo 🏠",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t51.82787-10/731580348_18076758197672876_6133050676008644844_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=3YzzoxTQbKYQ7kNvwF_cHTj&_nc_oc=AdqNPh0aOvWXWmq-uw1s2eHpVvW2NuVTUEWvjaEIxqgXmVicR7em5GZf53A_K_sTiIw&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKvP-zWmC_esL2z3t2O3I4Zn9KwD_ahxZOPvgvw9t63vezUa36SELb7xzsOGNuwYSWjDTdSgmu26g&oh=00_AQWHLJBKlWbmar91seEnkD9CRDYyluLNGGR-eTHe7NZZjg&oe=6B3173C8",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-10/731580348_18076758197672876_6133050676008644844_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=3YzzoxTQbKYQ7kNvwHole6l&_nc_oc=Adpm-wXQ7pDsh4PHixwc4V9d40mkogVVA0bN2kVPOd-NRMVcGbdEf_VyHJlWyN6X_t8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQINsP06KxW_0eXi0mPZNT0mYPZZmL1yrgyD1CbgHjxUFzKyXYDci5kVdqIfRAdZnqmMcii-5_4iRg&oh=00_AQWletGe2LkpoY8qRdmx43O79crcl4oiD090mpbncfqCQA&oe=6B31E448",
       "cover": "covers/103075448823440_1048557904348880.jpg",
       "reach": null,
       "likes": 0,
@@ -1568,7 +1639,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -1581,7 +1652,7 @@
       "permalink": "https://www.instagram.com/p/DZ0ad4UgQt0/",
       "fecha": "2026-06-20",
       "titulo": "Tu terreno baldío te cobra predial cada año y nunca te ha devuelto un solo peso.",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/727057600_18075854531672876_8438703086343894837_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6dnnKYHJ204Q7kNvwFeDNaq&_nc_oc=Adp-DUiu-2aihZyr5aUxeg5K_409vCwdXWIzr3tkorVlXYlcop7KazJMLbL2yC70DCA&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU6uYrWvlXI-6rMK36C3HRu-OefA_nloQxFcuDCNphbkA&oe=6B318CB0",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/727057600_18075854531672876_8438703086343894837_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=6dnnKYHJ204Q7kNvwGM_alG&_nc_oc=AdqpD3dzLUbQUk8KWR_95vyD4D2DitFTm34uo0bGpYSn3gQAU8Ghzg_DwCx5ATxmQs8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQUH1AX75ht9djwZHl_FpoGP9_0uLQ9g78yutmcy9wrKLg&oe=6B31FD30",
       "cover": "covers/18133908502570382.jpg",
       "reach": 20,
       "likes": 2,
@@ -1604,7 +1675,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 20,
           "inter": 3
         }
@@ -1617,7 +1688,7 @@
       "permalink": "https://www.facebook.com/reel/1781011099726192/",
       "fecha": "2026-06-20",
       "titulo": "Tu terreno baldío te cobra predial cada año y nunca te ha devuelto un solo peso.",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t15.5256-10/728453624_1021876090298869_8091848552281637074_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=K98CYU-owwgQ7kNvwHUkcyM&_nc_oc=Adquyi4WyWn2gVj5EjH-Pu3lG2q9l2ybcXx1vL4ynTnQGtkO_cAxRvzlqL0O4PBtqTk&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJyBqmm1DAt2-yLSML92Ju6Vuyc9n1hHClARlLqao5cwgw6do8K7VRXj3T3jvjkCTgfp9nqRpoHJA&oh=00_AQUnkNuYcIgCpiO_Ex7n88lhbSN8YbkOW_pRRW_0zBoKqg&oe=6B317CB7",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/980883761_1661463899286392_2353099829027081137_n.avif?stp=dst-jpg_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=tX3-twhmWqoQ7kNvwEuyL6z&_nc_oc=Adq2MrcD-VlgBGCvLEht75KyjdVA_0kVn2STWFkX-_bLzvrtaJGfCHKBRseXv6sRqgY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKnF47ddGlh4DbqSPhX36Ko5jZdnSK3akFCbg-ni93W-yJK5XdBy0EOvuvEifQ8iJ54DvbZekFSUg&oh=00_AQXQCWLRJPYYISt45W2Ha2GQ4I8cFaTCQVwhyVcrWa7vPQ&oe=6B31DB0B",
       "cover": "covers/103075448823440_1043357574868913.jpg",
       "reach": null,
       "likes": 0,
@@ -1639,7 +1710,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -1652,7 +1723,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/1043349818203022",
       "fecha": "2026-06-20",
       "titulo": "Tu terreno baldío te cobra predial cada año y nunca te ha devuelto un solo peso.",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/727323235_1043349424869728_5096695921689810818_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lo25e5rUCgcQ7kNvwFvbnKV&_nc_oc=AdpE3fApowH-8wd5HP6eKJbGXqh0F8COdZfG0wAhI19qkfP7ARmk4eWZfHt-v3fV2Dg&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKQYxJ6HZlwmnIOHd1B9e-nEKpg6lH_PZpecjuLn0USnuGNM-UgUw0yUnJGUSehhfHThobUVD7W-g&oh=00_AQUabWFmA5CGgNxTzc2O_wCI1yrHl6BoWASdFacgqGy5lQ&oe=6B318613",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/727323235_1043349424869728_5096695921689810818_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lo25e5rUCgcQ7kNvwGRyeAB&_nc_oc=AdooDxNzKLlzuR7DymOrvSTec-ePCOOxRHB1HM6PTZc7yZs1q2cukHUFSMSHWQQBP5M&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLI4rcWKVnGw6615xH1n-VCkaEfKXTJkJBxYmNYyLL4wJczlyJsRKyfZNME1e4n-wfoLL5Z-n-qsQ&oh=00_AQV7C06XUvJvkoQVzX-irfMqd6fQDqwaU8CGEa-UomJRng&oe=6B31F693",
       "cover": "covers/103075448823440_1043349818203022.jpg",
       "reach": null,
       "likes": 1,
@@ -1674,7 +1745,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -1687,7 +1758,7 @@
       "permalink": "https://www.instagram.com/p/DZqCsasGcp-/",
       "fecha": "2026-06-16",
       "titulo": "Antes de hablar de metros cuadrados, queremos saber cómo quieres sentirte en casa.",
-      "thumb": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/725205477_17934165654285298_4541669680102895949_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Xx6dU-qPtBcQ7kNvwFqbmm5&_nc_oc=AdofmNGAX4_CkoR6t1wZKQeRSvmJYS9ubtA-flh5vPD_z9uZm-ytY83SInpqybfF7u8&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXxHlgcHZ111KXrYnlbad7ErbCCs809fhY0SXhQqRCt8w&oe=6B31A62E",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/725205477_17934165654285298_4541669680102895949_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Xx6dU-qPtBcQ7kNvwEK_faD&_nc_oc=AdrD-ybG3hkicdz1zdOHTS2PiKJo8e150rJQSWCYDv5miY6kHjesiB_gn0ncniRXtEU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVla-tTXlXvrpJ0-0KwqhdQJfBJFUZiIJrWNvPJHfWwCg&oe=6B31DE6E",
       "cover": "covers/18105990452033595.jpg",
       "reach": 60,
       "likes": 6,
@@ -1710,7 +1781,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 60,
           "inter": 7
         }
@@ -1723,7 +1794,7 @@
       "permalink": "https://www.instagram.com/p/DZn9u4CjfMP/",
       "fecha": "2026-06-15",
       "titulo": "A esta familia le encanta recibir. Pero también son cinco personas con intereses muy disti",
-      "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/722224555_17934036978285298_5498790879008289381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hRRwzGelIyEQ7kNvwHflmNq&_nc_oc=AdqoU__eYCNKKIrsOYLS63FbroJHNXqpDlmO8OAsHFnO96R0nsqBgS_HkLKo8xHVGrY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWH01iqlDwFOKfrMLaaJCm863YpRv8hzawndjIJQvenHA&oe=6B318DB3",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/722224555_17934036978285298_5498790879008289381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hRRwzGelIyEQ7kNvwHu0iZ7&_nc_oc=AdomwDjMIr9-mE9NQbsjLD3az48dzvEvHJnnaDPv6N3j7PYfH0XWcIK68qQAHeuuWrQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV3YjYIAtv9KtNVsnXvnHKKwjp2Pikw5ES0GXqRZmQ97Q&oe=6B31FE33",
       "cover": "covers/18121032370738242.jpg",
       "reach": 161,
       "likes": 8,
@@ -1746,7 +1817,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 161,
           "inter": 10
         }
@@ -1759,7 +1830,7 @@
       "permalink": "https://www.instagram.com/p/DZXvHQOlCwT/",
       "fecha": "2026-06-09",
       "titulo": "Ésta casa contiene mundos. ",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/720408040_17933032281285298_4462399519601531966_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iDE5l7n1X08Q7kNvwG37pMT&_nc_oc=Adq0rbgnEennl-YBIyZQhWPnWQ3jopr7Ivu5CpyVr2FRoImN8DO4fuO951GjRrMFCew&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXtLm754GgbXzZ2AIQ-89rvGqovA7wSZOc6m5Pg7YaDPQ&oe=6B317654",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/720408040_17933032281285298_4462399519601531966_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iDE5l7n1X08Q7kNvwEp_UIq&_nc_oc=AdoD2AjDM58VCKnTWQphxggIgHtrLFDVcOwoKIpRbRUYmrUxbPZJV3bUm2AaOEdzybc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXXsCMN3Twha9z4Khiuglktezn0jVAMhDKjFl0lkMWaug&oe=6B31E6D4",
       "cover": "covers/18109466642299981.jpg",
       "reach": 94,
       "likes": 13,
@@ -1782,7 +1853,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 94,
           "inter": 14
         }
@@ -1795,7 +1866,7 @@
       "permalink": "https://www.instagram.com/reel/DZLWqaXyQhm/",
       "fecha": "2026-06-04",
       "titulo": "La familia de Casa Zara es de las que reciben seguido y disfrutan tener gente en casa — pe",
-      "thumb": "https://scontent-dfw6-2.cdninstagram.com/v/t51.71878-15/711709605_1011258861378951_4095318302783290289_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HFv6aPqfkpMQ7kNvwEDYRME&_nc_oc=AdpJaTNcyBtUlopcn1bLiK0u3_YzgOlRPV7LwQzji_Weiga2ooXLwRnvSG_E2uw-8e4&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_tpa=Q5bMBQIXwVpkvjG2Z6XIvV1PDqVB8VuFu4xCPW45EM9kHb8R6mz_lp4cfLdAs4wq2dco8TbWgwfNZroQOQ&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQVaKB0rb7C0JOyDLUwpzGMyb2vERrCc2-ybP4e8pQrA3A&oe=6B3180D8",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/711709605_1011258861378951_4095318302783290289_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HFv6aPqfkpMQ7kNvwHR304g&_nc_oc=Adp8Wwb1XkAgqaJ_T_fxWnmc0yBuVlAdMEYKOrI0hDtlobrfAKWK_VBr3ZcH_8wHBkI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_tpa=Q5bMBQIb_tWmklX3TRJmXlomKP6lOHYdjASNtCsYLKcppEtQidUSeVQB0_zVRCZPxi9Rf3KUtHmu4VQcuA&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQVvKc0Nskm_KUlw4YM6Pf2xbRJJeF0Ki8qE81l1WZ4IuQ&oe=6B31F158",
       "cover": "covers/18124856254716785.jpg",
       "reach": 228,
       "likes": 4,
@@ -1818,7 +1889,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 228,
           "inter": 7
         }
@@ -1831,7 +1902,7 @@
       "permalink": "https://www.instagram.com/reel/DZGFUOIsm8L/",
       "fecha": "2026-06-02",
       "titulo": "Cuando el inmueble se convierte en arte: eso es un INMOBILIARTE. ",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.71878-15/715550207_1292780755909062_1878024402869908764_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e3eIHe5A9VUQ7kNvwHra-vG&_nc_oc=AdrAoyTY7VXfvVxTGinvZhcZM0CjJ2SE0Qzw2618hRJaJijjY09XpFc4g4_FPCgA7EQ&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQLNt2owwbAhGCaUUB8GTm9qNUh-jrOajUSD9VEe6yCTAnHq-r1rYinfTXsZAw05jCor95uAH0IXxg&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQW-zz-I_9_0FHbsyzQf6Z8wGp5mCII10momJVz-Hctxhg&oe=6B316EB4",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/715550207_1292780755909062_1878024402869908764_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=e3eIHe5A9VUQ7kNvwH33slf&_nc_oc=AdrY9-HQ0x9NWak4-ir0J06OGzDS2l9zWPPSjPHdXgbI28RGAiJaL--9SORVObuu6Ik&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQL8Y4QiRg82USbIgvFfoq1CumY2VlVmsnp4Ad6OPn-BjJLRus9DDPFQxCtYPBJmZ_SYAFdfy4IMrA&_nc_ct=FQQlBhUILDwVChUIAAAA&oh=00_AQWXEJAlgQiy2hRU2SxywuGftRgXeHKGEogYMltLjM0_Cg&oe=6B31DF34",
       "cover": "covers/18116567470831363.jpg",
       "reach": 103,
       "likes": 1,
@@ -1854,7 +1925,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 103,
           "inter": 3
         }
@@ -1867,7 +1938,7 @@
       "permalink": "https://www.facebook.com/reel/1322193596552116/",
       "fecha": "2026-06-02",
       "titulo": "Cuando el inmueble se convierte en arte: eso es un INMOBILIARTE. ",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.71878-10/711249674_2531954080600044_3852685510744005785_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=QZfwcBZMZiUQ7kNvwF9rYln&_nc_oc=AdpYOhRI0Iz8Z68gtGNK0kPaDH8wHCbwEsgAqTIIq8HJVL6vEYv1sBA-W3NezXoJHNQ&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJq5aa7R7qFV93gMxJKOqmJfdkbI6PHsIu5WjRK6Cg2vg4pOZOR7aob9rTqjF6o7PTqqQ0rru0UkA&oh=00_AQVt_s3w8JCYEtiFyFdliqAEKdgXrH3YXrx8ikIXZK8a5Q&oe=6B317461",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.71878-10/711249674_2531954080600044_3852685510744005785_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=QZfwcBZMZiUQ7kNvwGrCmZq&_nc_oc=AdqC6IPM8mb09pHI4K-su_0KNQri6i6aMXpEBH7eNzhr76kc_nHLN4GgsKfYm9s1xy8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJAfgT1vX78HCwGhV1zWcJHMMBurmXHZYXh3HQ4zjxbddI7QFYo6dRuEu9cFrzuPGBKTbZeXxAVNg&oh=00_AQU8_l5An92U5Lr6iUzD4Sbsf8L1ak25NjRWClNPVlsyYg&oe=6B31E4E1",
       "cover": "covers/103075448823440_1027726609765343.jpg",
       "reach": null,
       "likes": 1,
@@ -1889,7 +1960,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -1902,7 +1973,7 @@
       "permalink": "https://www.instagram.com/p/DYqVf8tNX9R/",
       "fecha": "2026-05-22",
       "titulo": "Para este proyecto, la familia buscaba un sentimiento de hogar desde afuera, que fuera una",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/706035797_17930164578285298_3331477044177351835_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4YWFp4FKstAQ7kNvwHca2rG&_nc_oc=AdqSziUnxvG-LfC86KrqR0FnOMKidIQ2Ca5DTCnvLjHteLAg2GMKXN5i6uz6nhXP93o&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVf-DS6vazFu2eKF94AqDLhS0M_30hPqJ8u-WmM5J0LQA&oe=6B31707D",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/706035797_17930164578285298_3331477044177351835_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4YWFp4FKstAQ7kNvwGDndd7&_nc_oc=AdoObppf1nVAJtGbp8YCVtRuJXKlezUrqj9hrHpcotm_R00lw7UPUuLo7oUx5j8dgNA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV9rB18hYovgsVJRkjS_IFjXY7DqbI9Ss1ijNa6e0ZZfw&oe=6B31E0FD",
       "cover": "covers/18130855747598600.jpg",
       "reach": 90,
       "likes": 5,
@@ -1925,7 +1996,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 90,
           "inter": 5
         }
@@ -1938,7 +2009,7 @@
       "permalink": "https://www.instagram.com/p/DYmx9a1nAFv/",
       "fecha": "2026-05-21",
       "titulo": "¿Y si tu casa terminara siendo un elefante blanco? 🐘",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/704972197_18071674565672876_4349429814434119374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qe5cCzbARHkQ7kNvwF995L9&_nc_oc=Ado0UEWyn54uHan7g1WQpQRw1QZ72VT6IsgerO71egXB6n3FZy0F7HKm8VGYsQx7yn0&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVaHkVUgMP-YIIzxMqJA-UkIpgnO6_GeZ8Vp4k94EZcTQ&oe=6B3196E1",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/704972197_18071674565672876_4349429814434119374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=Qe5cCzbARHkQ7kNvwEAUFgA&_nc_oc=AdpqbYFTf-vxb0pbtvsEKjqamNUrlkP7-aKuzd838KsBNd8LKXfxm3dZJ4pET6OwcK0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQV4S-YcGSeXdvDi-xR-OHlgTeIVt-6B2sNn4qzRyZjnPA&oe=6B320761",
       "cover": "covers/17891387412494707.jpg",
       "reach": 71,
       "likes": 3,
@@ -1961,7 +2032,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 71,
           "inter": 3
         }
@@ -1974,7 +2045,7 @@
       "permalink": "https://www.instagram.com/reel/DYmqSDgsLN5/",
       "fecha": "2026-05-21",
       "titulo": "¿Y si tu casa terminara siendo un elefante blanco? 🐘",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/703157652_18071666435672876_7128530492763649071_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4EcmFqXu8_kQ7kNvwH9vWYn&_nc_oc=Adq30YzyvYrDrFhyyYwTOICW1eD7mrcMK-8-genHRmAb4wbu9v2U38RJDmHkYKGPLQk&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_tpa=Q5bMBQKrogVcFSpTI5EqKUKGjovEnpfigr0_DEL7p3inZJKrVNvrJUZ32-MZ5CGGJXNiSmDFDtUhmAO1DQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXpRW_Rp6gqm93o9dAEuDFHdBD5dVXubxZWQ6SRqdI7Xw&oe=6B319570",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/703157652_18071666435672876_7128530492763649071_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=4EcmFqXu8_kQ7kNvwH2xozF&_nc_oc=AdoXD2PMfzuhPCKXGZsMtEPlyZLh8_M3jMQcaYdRjjv3gPmVupo-CRe155icJ7HeGYQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_tpa=Q5bMBQI46cD-NM7eHN1P4iHxmOXRpfmbj6rm9us2c7DxINvscWjVD8iBQO1zPih1bfSkP095EG5cujVfZA&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQUcCauVOQHimspcnHIbT8QIt002RWwp4NKDCE6qS-LqEg&oe=6B3205F0",
       "cover": "covers/18109704826912272.jpg",
       "reach": 44,
       "likes": 2,
@@ -1997,7 +2068,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 44,
           "inter": 3
         }
@@ -2010,7 +2081,7 @@
       "permalink": "https://www.instagram.com/p/DYNExB0lIkc/",
       "fecha": "2026-05-11",
       "titulo": "Antes de hablar de metros cuadrados, queremos entender cómo vives.",
-      "thumb": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/696759389_17928436014285298_4096187264086779624_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V5sVUI1k8UgQ7kNvwHONx8r&_nc_oc=AdpJ9-NacpSKMjtSekj63FxsenYrTspoAL-1jc1yrSGqqxkBqsRDmZcELx7js_StZck&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWc8BjqQaywRcy8Xrs2cJ6akjA5RMJnoBHjlmcbnLk1Yw&oe=6B31767F",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/696759389_17928436014285298_4096187264086779624_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V5sVUI1k8UgQ7kNvwFOo7zk&_nc_oc=AdqFudR45lLCwikVeldJpfhfAlS9KXdYLyRL7kB9zerTHVl8PNRP9ItFlYPlBfkpWS0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVvX8t77K0c5Nk9L06L8eKHHi4rqBFbBISOHnc8nDRcRg&oe=6B31E6FF",
       "cover": "covers/18083347436420614.jpg",
       "reach": 60,
       "likes": 4,
@@ -2033,7 +2104,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 60,
           "inter": 6
         }
@@ -2046,7 +2117,7 @@
       "permalink": "https://www.instagram.com/p/DYBdTd9FQbH/",
       "fecha": "2026-05-06",
       "titulo": "Cuando Él y Ella llegaron al terreno, lo primero que hicieron fue señalar el parque al nor",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/688627897_17927727117285298_138870974399888562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OJquxdPNrIAQ7kNvwF9KoRB&_nc_oc=AdqsoQQHmDIkBwIRl_qIhwCwUdPL-iBeTEyLb-6ifTS0iiZDYMsassXill_PUeF96-s&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW8k6uzZPbVBwjAnlySHXFZOL2tGn8vWr7mBPU7gVBWwQ&oe=6B3176DC",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/688627897_17927727117285298_138870974399888562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OJquxdPNrIAQ7kNvwFPPk7Z&_nc_oc=Adq3JcK1ElNbHnIb24nTWAfZ1QfkPKaxdLXA2vlOOi_thYmq6a1K6aLOBbngGMIBl-4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWMTV9k_iioXNVaeaK_D--9d9U3UEw5IfPwPyA5USFNEQ&oe=6B31E75C",
       "cover": "covers/18113426998844425.jpg",
       "reach": 94,
       "likes": 11,
@@ -2069,7 +2140,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 94,
           "inter": 16
         }
@@ -2082,7 +2153,7 @@
       "permalink": "https://www.instagram.com/p/DWUHttiFMv-/",
       "fecha": "2026-03-25",
       "titulo": "Desde el inicio sabíamos que la casa tenía que abrirse hacia la vista al lago, sin perder ",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/656447900_17921146341285298_4214840514439039893_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kIbLfU1-HH4Q7kNvwHYxwQd&_nc_oc=AdonSbkpRM9enBe_yCO0--KCOaeAqfjI3369sJ1CY4drc4moBnrMG3oPvQiEkjlfgl8&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWhNQOjtDziyLuOXE-rVvC6mJwyBrRM2KKEskRZOZz7Pw&oe=6B317AB7",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/656447900_17921146341285298_4214840514439039893_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=teFpKCTO7mEQ7kNvwGS3boh&_nc_oc=AdrTv44HIIXBUqKESqFQB40D4MRTbrgTQUnquI9QposwBE2-uXDuv8efgc9WdcSqsDQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXMXx6X9Dqu9HHwAps5_ZYrXNwt9cN73rL8-CKCCgvXlg&oe=6B31EB37",
       "cover": "covers/18088766621239285.jpg",
       "reach": 207,
       "likes": 13,
@@ -2105,7 +2176,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 207,
           "inter": 18
         }
@@ -2118,7 +2189,7 @@
       "permalink": "https://www.instagram.com/reel/DWFAdqgAYAx/",
       "fecha": "2026-03-19",
       "titulo": "El principal reto del proyecto fue aprovechar la vista al lago con una fachada principal h",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.71878-15/655947266_1623477665750837_4225092013047551085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7N8nMUE8jSEQ7kNvwGsTzvb&_nc_oc=Adrj2I9xoztRQ0rKkjnRWT2ryHkeaut_Mup3z855J1xOuOBpq0gMwM4NiiWq5WqnV18&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_tpa=Q5bMBQIU4u8ukZE01e4tdA68JmU9NImNiAcpT8JqCLzQJ63UZHyTJp0Ygp7dvV7EDisZvDfWTqV8rSRDGQ&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQXcHLCMFFMdrrrO5QxSNk2sI0UIF8h5u4hUof4PpCBAuA&oe=6B318573",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/655947266_1623477665750837_4225092013047551085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7N8nMUE8jSEQ7kNvwGPFM7g&_nc_oc=Ador21ey2B10IujVufv_W8qUGg__-NXFSaXKxDRDAH5RiOx2A5d38JFsUBobNl8paUg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_tpa=Q5bMBQIru3i--xQhs2vzTPKd4rcAOS2xqfmSAKAp0o8divj8W3JKMm7fIY9QQ24uMlSer10fr7KJ_e1RGw&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQWSciV5GZFvjR4PQt9hupRAPwpoLMpQLyEw7a9T0Ff1yg&oe=6B31F5F3",
       "cover": "covers/17864510145528441.jpg",
       "reach": 94,
       "likes": 6,
@@ -2141,7 +2212,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 94,
           "inter": 7
         }
@@ -2154,7 +2225,7 @@
       "permalink": "https://www.instagram.com/p/DV1GhbyDdLk/",
       "fecha": "2026-03-13",
       "titulo": "Un diseño que se organiza a partir de su vista principal: el lago.",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/649671814_17918579631285298_2751087388919935295_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GLwt8_30pZgQ7kNvwHQO1ZC&_nc_oc=Adpcrt-kPh1uHWIa7ecYYSY9BKauZYAJ0_zjzUuMFSyrBNHx7xn_tzuJNSpJwxvw7qs&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWNj7xmXhHNW7MLjCSPADCoA0IvJ-rbIwKgZimYy5H88Q&oe=6B319EBA",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/649671814_17918579631285298_2751087388919935295_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GLwt8_30pZgQ7kNvwG1-pNU&_nc_oc=AdpIDIVuHWcgfmxXh519NJVgA4uvNeE_zmUla4OA3P3cczTeYnqABNT3pEPptaYc0TY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVYq6zwjEoGHtXlnhQlYabzrMZaZOzKOA-GZd1gtYWFyg&oe=6B320F3A",
       "cover": "covers/18098033881953692.jpg",
       "reach": 94,
       "likes": 6,
@@ -2177,7 +2248,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 94,
           "inter": 6
         }
@@ -2190,7 +2261,7 @@
       "permalink": "https://www.instagram.com/p/DV1J7EcjeO1/",
       "fecha": "2026-03-11",
       "titulo": "Aurum Arquitectos",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/649967769_17918575794285298_6943710406458823793_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jxJ0w4IdNBoQ7kNvwEp2t0-&_nc_oc=Adple-crZewc_YYgRQ5jgZ1sBaYzQbd8hWaIZnDb_-E18hozex318cuLTUmQ0NtlGUQ&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVub3isr1dtDagXwENESFZd-piOvSqk3iO06SsRaqGiZw&oe=6B3189E3",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/649967769_17918575794285298_6943710406458823793_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jxJ0w4IdNBoQ7kNvwHuLtXZ&_nc_oc=Adrysdywe33HBy_XyheTsLBhnv5ggEEXmgUXJ5d-j9gvcCLD7F1xmtoSZjyhSjd46iA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVXbI4oyf8RbcNUj1wmPQOpFr-blg2x1es0OpFSu2tcSw&oe=6B31FA63",
       "cover": "covers/18004045742854571.jpg",
       "reach": 97,
       "likes": 5,
@@ -2213,7 +2284,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 97,
           "inter": 5
         }
@@ -2226,7 +2297,7 @@
       "permalink": "https://www.instagram.com/p/DVsh2-tjVbH/",
       "fecha": "2026-03-10",
       "titulo": "Mejorar una casa no significa necesariamente hacer los espacios más grandes, sino hacerlos",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/650280502_17918605044285298_925277570421157284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UaWtaGWMxBMQ7kNvwGM5Gvl&_nc_oc=Adq2KPSAoRGRGwwILdwuEGk7TopGxjRjxg11I_FBAr8cuVdEPtvLAr6xJEQwIebtZcM&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUpoPvz9Z5xioWHlMYTa1Ksrs_ZwUf6vuCOTp8qKIKAHQ&oe=6B3199CA",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/650280502_17918605044285298_925277570421157284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UaWtaGWMxBMQ7kNvwECziH4&_nc_oc=AdrVUJcyDH2l3q_VOfr5GeK7CPTvRn3q63dEc2L0opPL7qbK7JBkODQl8Btk6_oK6uA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVKC_eqkGOmOYQFEpJCuVIoeGxf4VNanIuG_4ovYAFBkA&oe=6B320A4A",
       "cover": "covers/17849292414659967.jpg",
       "reach": 104,
       "likes": 6,
@@ -2249,7 +2320,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 104,
           "inter": 6
         }
@@ -2262,7 +2333,7 @@
       "permalink": "https://www.instagram.com/p/DUtNrx9meyb/",
       "fecha": "2026-02-13",
       "titulo": "La arquitectura también se siente.",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/632249090_17915032170285298_6108370159403446284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CwokjX3q3ZsQ7kNvwEmI8rf&_nc_oc=AdrJzyO-M8uI2kHzN5YqIQhLWtmSdO3OzR2qKeEe-CtReuWF1RQkDVMe8S4alVzQyYo&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUWEq1p4xtMsfcgSU5T4SinI-DXGtKjmw6ODNkvb5X5Ng&oe=6B317CD0",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/632249090_17915032170285298_6108370159403446284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CwokjX3q3ZsQ7kNvwEePUC1&_nc_oc=AdrCPqPgeX8HgXdPV9C70oh6NdtkrhSpvXuNidp_D1rr717Lv2FxE6jrwMDul50K3kA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWSnvNUZMVHVc2TeP29Ln3956mM4ZimgUTX1ZBT-i2LDA&oe=6B31ED50",
       "cover": "covers/17906720001179646.jpg",
       "reach": 103,
       "likes": 8,
@@ -2285,7 +2356,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 103,
           "inter": 9
         }
@@ -2298,7 +2369,7 @@
       "permalink": "https://www.instagram.com/reel/DUlR5Lqkmm0/",
       "fecha": "2026-02-10",
       "titulo": "Espacios pensados para vivirse, recorrerse y disfrutarse todos los días.",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.71878-15/630416686_1613488669992375_303293892401956773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=knx6cFEC9BEQ7kNvwGu9EHP&_nc_oc=AdplGH0Enkcvwg23UmOO2DW6vyd074dDbFF5TcGyNYwRAO5RHadJ6CFE_XNHeciKO48&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_tpa=Q5bMBQI96bkJogbqNjQXawqpsIzrhDGZ1ktAoutxqu8kwKspwBAG8Ye1AL3WdwKH-jxXYAv6iOiipbjuOw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVoCU45dYD78MMIZbzP263QGCqCPY9DHsGUeUN-yzQGDA&oe=6B317324",
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/630416686_1613488669992375_303293892401956773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=knx6cFEC9BEQ7kNvwHMr6gm&_nc_oc=Ado_zjRSd0-PkJMe-7Tu-hRwF0oOq5g9m4hCEdXp8jJX8xkoBEFtt9h78LXEy52wVvQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_tpa=Q5bMBQJukMGLDf7NcKFAPuTO3FlytaJHMHlG6KQ4enP7TKLWVzw3c7Vk6UapPAFCO8iFRzPt5FY96e_7rw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWt_2m1-sPY8dNG5oJr63q01zylsI0t8MmVx_79O9Otsg&oe=6B31E3A4",
       "cover": "covers/17847940893648185.jpg",
       "reach": 253,
       "likes": 14,
@@ -2321,7 +2392,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 253,
           "inter": 16
         }
@@ -2334,7 +2405,7 @@
       "permalink": "https://www.instagram.com/p/DUdix-6DYCo/",
       "fecha": "2026-02-07",
       "titulo": "Proyecto residencial diseñado desde el terreno y la experiencia diaria de vivir un espacio",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/631391218_17914206135285298_5808204445084195751_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZWWIGkGSF_kQ7kNvwH3i1Ao&_nc_oc=AdquvVC5f3wL6lHAXTLczxkDQLvMw_CPWA-VlZ03i0R2MNxgnZs9S1O4Qga4jO0nmQM&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qmX_06uwOhY8bKaI_O_yEw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQU_7IYDAhFMeUU2qbY-JeIKo7afpKtR2geS5-oh_Juy_g&oe=6B317ACC",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/631391218_17914206135285298_5808204445084195751_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZWWIGkGSF_kQ7kNvwHSB9Je&_nc_oc=AdqYp1aEGX_lxb08hHNd32j-aUvYo-CCVFgyqGR9Y2LGDcp7U5BrmcRandDVaPmfM1c&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=McXrfTxCcPtcoDQoKALHYw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXY6_sFhztBNm_F3-B4yAM7CZuRSH4Ij4BzSGm6ukd3VQ&oe=6B31EB4C",
       "cover": "covers/18090080087032440.jpg",
       "reach": 138,
       "likes": 18,
@@ -2357,7 +2428,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 138,
           "inter": 18
         }
@@ -2370,7 +2441,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/275555734908743",
       "fecha": "2023-05-17",
       "titulo": "¿Está buscando una oportunidad para invertir su dinero y comprar su hogar de ensueño?",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/480172003_656878350109811_466986128864793914_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8N7g0NzJ3rQQ7kNvwH7a_kz&_nc_oc=AdoIDmxaron9CD_FoBgxSwFi2zWFmAizvm6wWx_KwnE7-ZgnNVogOLfdgjZory9Mv4o&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQIgtuMCZ9ESbNDXDjq5FqK5_uAARCkErLRstEN11RUlB-UtJFOdofhv7Kdd5YalVJ56fky6Gy9rVw&oh=00_AQUwzPWTM-Y9_uN8Gf2U17Yh9CoHmVDJUDEnOzJFu4Yd9w&oe=6B317C74",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/480172003_656878350109811_466986128864793914_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0xJwHV4oSAIQ7kNvwGFhVP0&_nc_oc=Adotdo3HyubS53ixhSf67oRTSHAKncSu8AIfM3VY3yf0rZWNED4IdXEm9fq1n6tl3_0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLWP2OZFIxwvGxMOc44BanDLWgSbYdqWFN22rgU_nj06wmgWHHOjbWherRMtCWxgHmKAcWT_ViURw&oh=00_AQXD5b3K6kU6DWbWBcHnVCDP-CjWc7GbDGitkDQ59BqUYw&oe=6B31ECF4",
       "cover": "covers/103075448823440_275555734908743.jpg",
       "reach": null,
       "likes": 0,
@@ -2392,7 +2463,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2405,7 +2476,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/274481031682880",
       "fecha": "2023-05-15",
       "titulo": "¡Desconecta del mundo y encuentra la armonía perfecta en Altozano Residencial! Practica yo",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/479145914_656878500109796_5268506053912722047_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=V-m2W4s7gcEQ7kNvwEhMvvi&_nc_oc=Adq_mTiCjsaSnuq3n3FTK2WVK2cbMCVREEFVjV0jeZyXfFwsA4SpRva1VdTvrnUmOMw&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJK-x0DUnpy599ztESzDl0mXu6XMoWovTzp-v4j0SPeyjaN17pY_peIO4fSijKhBMBjlz9fTFct7Q&oh=00_AQU0CwIDPwcJNT_Xb36-QWLclEE7gFaZ1MK6rng3A493Ug&oe=6B31A1BC",
+      "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/479145914_656878500109796_5268506053912722047_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=V-m2W4s7gcEQ7kNvwGrRS9i&_nc_oc=AdpwLev1bQE8G-i6zLPpC1vnLgADq-99BFwNaO9yMvB_cFB63OrSUd3a7SWMROQt8Ls&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKyXDUYSfKzvYjtQOxzQlVV2xeQXU9Zw8Tj9WWmL8ybx1aNmCLLCFzEs7v84_C4vFxH7SLwSYTWsA&oh=00_AQWKYrrsRgA-c3EblS2bTJhRT1zfKSShIuK0fH4dVcKxlg&oe=6B31D9FC",
       "cover": "covers/103075448823440_274481031682880.jpg",
       "reach": null,
       "likes": 0,
@@ -2427,7 +2498,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2440,7 +2511,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/272159698581680",
       "fecha": "2023-05-11",
       "titulo": "Buscas una casa en venta en tu estado pero no sabes por dónde empezar? ",
-      "thumb": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/478469758_656878583443121_2452048261610629501_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F60xprr5SW0Q7kNvwHlUy8_&_nc_oc=Adpgn-lbu4UtAQ1tEzMIzDsSZGQkq3VRoBRba_xiopxN26ixkzUXBwIJ7zkHXcNN-P8&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLjIliZGDKgTMPybK19EVrVF8h4aPi5GsUwa_B0ksXoXjDvL_M38opbD2m9ziRovl_vMbPZdvdkxA&oh=00_AQXATNMe01hVdtqGQburWZix-KHTdgdKpk6zkrJiiNeEuw&oe=6B318342",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/478469758_656878583443121_2452048261610629501_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jp318rRfbMAQ7kNvwEteux7&_nc_oc=AdrfAsWp8d6ak8amrOPbV1iqIza94HG-wcxWMslrgkYUMKDJ7IKZ2RezcexOa7RUPyY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQIe9pKEIXUpba_3V8zECqqAN3HyNa0qReqEpRDox87u0nuAUXxhNfm6Uoe9I-anhi8mLxvktO2hIw&oh=00_AQWGLVqPybTCKTaZzPOf9_ZkM-1DprMjK3891OyiaWeIEQ&oe=6B31F3C2",
       "cover": "covers/103075448823440_272159698581680.jpg",
       "reach": null,
       "likes": 0,
@@ -2462,7 +2533,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2475,7 +2546,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/271623005302016",
       "fecha": "2023-05-10",
       "titulo": "No te conformes con una casa que no cumple con tus necesidades. ",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/480214651_656878380109808_1305036296896667990_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QAFfBP2jQ0YQ7kNvwHQu5bh&_nc_oc=AdoPa4anzjI5pTycu-Yv3PRtz5ohZ9rgU_hLmI02irQVbPTo4LRIdlOiRhHhRWMCJXA&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQIv9Fc1PtheDDTNppZ8OJHdgtUbJK6I_3tiWa2eox7pp2ukGEXbt1qa_9n4w57u8TOtdrTIJHmSDg&oh=00_AQVLNUlfvbGAzwgN_CcqiwPSCwbWFk6V72wraDmGc8sqFg&oe=6B317979",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/480214651_656878380109808_1305036296896667990_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OchcZPGlfQYQ7kNvwHoJCZL&_nc_oc=AdoCTZtbZgxy1g86-SnjQlvqJjSK5EQixTiIJwp3YD0KApmStr9tnzrZwJUSE7mJtaY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQIH8FLAWeC2p1ia661CR1Tea68-iiXJ-QAyZ9heynY8TbNBCY86CQf34gxbjacRyDjK6TFxyCG7DA&oh=00_AQVkL3LzS3MD6GmUrJfDUvl1o9i0puKR886PijF2IKCk0Q&oe=6B31E9F9",
       "cover": "covers/103075448823440_271623005302016.jpg",
       "reach": null,
       "likes": 0,
@@ -2497,7 +2568,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2510,7 +2581,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/268259332305050",
       "fecha": "2023-05-04",
       "titulo": "No pierdas la oportunidad de invertir en propiedades con alto potencial de plusvalía. ",
-      "thumb": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/480279385_656878643443115_5950618157186552740_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-noLAGvl4-wQ7kNvwFDYHU2&_nc_oc=AdpzuhX0L8OfpvJFYwbQJrJ0yURhlAM7Qv6pRks2nG5khERyurPKN3OB9B5nzMqLbow&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLCPBRhvbRv0jopkk4VNipS4IM1-41gLSS8StNahYw3IM_DYDmkcpOCrgQaVHPgwHAfkchO8zOWNQ&oh=00_AQUDYr52HbfrqTIT1GlLnVmi9A4sD9i3GixVwJz9AI24_g&oe=6B31A4C1",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/480279385_656878643443115_5950618157186552740_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-noLAGvl4-wQ7kNvwGtXFGP&_nc_oc=Adq6q3QK07ApFjsjkOfvbmniYP3jF4JAJlWhLnM9cP1PjEjsIjTVFESE4nXJ5ajMwUk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQKF79PaTFVg_ZlroBX7WvQTjHHlMNW3QPAZix9znwgJ0e3Bt-jRelbVjuBq7PBS8TcOJasXe00Jrg&oh=00_AQUPG9VhXQwAG-W6mpByrjIdJrtaGVcsqOyPHmWK7Nzqlg&oe=6B31DD01",
       "cover": "covers/103075448823440_268259332305050.jpg",
       "reach": null,
       "likes": 0,
@@ -2532,7 +2603,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -2545,7 +2616,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/267566629040987",
       "fecha": "2023-05-03",
       "titulo": "Disfruta de la serenidad que ofrece un hogar frente al lago en Altozano Residencial. Despi",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/480171829_656878546776458_8486516513562218623_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=I8bKlxZkG0kQ7kNvwEyLu8r&_nc_oc=AdpciW5N287StSHhJh9Aaiy21JOjgdg_T2xgx8Nw2C1_SMqqCVZB1B2u0VgNIzKuNHA&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKIgwZO9DyhACSs-elRvwhNViKqXATG8nPkl7BQWBrb0igNMJs0DmaEuDBt9CSocIpiPHF1s5SaBA&oh=00_AQX_ucPiz1rBPTP2l3R2auHnYN4AhWFmel6Xcrplehmv3w&oe=6B317695",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/480171829_656878546776458_8486516513562218623_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZpQK14QIolYQ7kNvwGKgRMm&_nc_oc=AdphYW8f57aStZ8fnwGaogfr-HN7uEJgSbQBav-c8gzTmjDWraDu1iHMa_vCzIrCjtI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQJITA6Eu_SvDzsK79EczigJ9wyTU5sEJDwwYGioTzfgBdLrvHLypGqqlQXyEzw3Y9N5k4UuFZSNoA&oh=00_AQXwuiA7Fd6aEBqyD9YMrC1FdsasAE_INw-TFsjYzzAHkw&oe=6B31E715",
       "cover": "covers/103075448823440_267566629040987.jpg",
       "reach": null,
       "likes": 0,
@@ -2567,7 +2638,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2580,7 +2651,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/266409285823388",
       "fecha": "2023-05-01",
       "titulo": "¡Descubre una nueva forma de invertir y hacer crecer tu dinero! Nuestros proyectos inmobil",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/480205630_656878563443123_9099944364471319657_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kWt0sv30nAMQ7kNvwFqpuh_&_nc_oc=Ado7j9YAbyRRoud_Lzgisb6kv8bAG1tgz9DrWbwp4w3zD80Zyuz8bTXi9GVB8D9MeXg&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQJQDD3zdzxtQe-WZwvubhIScHQ0WewRgn2ehAMobwpp-AHvkdU2k90cD1gCP1FXKY7EMXfl589y1Q&oh=00_AQVk8VMY8at_4_V_FGDItgmynGt4pCnTPCMT943LubKH6A&oe=6B318247",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/480205630_656878563443123_9099944364471319657_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kWt0sv30nAMQ7kNvwGTvQ9e&_nc_oc=AdrWCgjnTsl47KxzO8ttXMhPtpuRNdJL1DjOA4dx_Jao0RN5XKKamTaCIKsgfQC10eQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQL-ted-LbHlInIKyZtv2lQdsG-uBKCWRy1Kaekuqb4AZbx5swZcqTkJ970e7QXhA9emSPSGyYdC0Q&oh=00_AQU-m4-6H-3UNmE2hm1IRCcKpBDn9iZv_CyOJEvPMmzzlQ&oe=6B31F2C7",
       "cover": "covers/103075448823440_266409285823388.jpg",
       "reach": null,
       "likes": 0,
@@ -2602,7 +2673,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 1
         }
@@ -2615,7 +2686,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/264669542664029",
       "fecha": "2023-04-28",
       "titulo": "¿Estás pensando en comprar una casa? Asegúrate de tomar una decisión informada que se adap",
-      "thumb": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/479899942_656878740109772_5932461923331783978_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_DE4Fiq_PMgQ7kNvwGdtdls&_nc_oc=Ado1ED39yAa3fGNIsyOv1a8mmH7Q7MiowsxwMjAw5aBeQixnuEaIY4IDXNvKEmiahNI&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQK_lTcsCIsaUryIlUgQFyzgC78mT0YMfoe-LLJIZAwXRtrqquF5KfMy2Xl59GIEmP5wuO0rH2HpoQ&oh=00_AQUG7kfu-ry7d4ar-0sAxaX_Bs6tpaGaYGZmjgNIWUsVhg&oe=6B316E7A",
+      "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/479899942_656878740109772_5932461923331783978_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_DE4Fiq_PMgQ7kNvwFwfoa0&_nc_oc=AdrOmrxoCq-8ooxIOx-M67P1Z3rGjrrpG0EhzLRTjZSyQslORccLY7VumbyDwGL5iAM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLukvC7_RcqeStG-wLGpFYjZkGr0YT5x-66q43RBeku1i-9AK7x7VSJV2PUeGYmFORg2vwXzrT_Uw&oh=00_AQVkHhzFvCIzmMzC4HxdFEO_yJksZaMP2VD9irfsHPtO8w&oe=6B31DEFA",
       "cover": "covers/103075448823440_264669542664029.jpg",
       "reach": null,
       "likes": 0,
@@ -2637,7 +2708,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2650,7 +2721,7 @@
       "permalink": "https://www.facebook.com/1051195277418476/posts/262592929538357",
       "fecha": "2023-04-24",
       "titulo": "Si estás buscando una inversión segura y rentable, ¡Altozano Residencial es la respuesta! ",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/480178196_656878353443144_3903971609155200765_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EgOHpuNpGiYQ7kNvwHTRxpa&_nc_oc=AdrAx1Lp53Uk0xDogP6wz09fJ3Ii_5bTZR9z8vadAYYhCpE9DL6FDOlZOTrH_Ob6AoM&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQLn0VvV30bGQSdbKEbPKVouMUwkH5Hvl4dfVENNxUksyZshqWB4mHkKgZmxzcBn0pz2pMrdZ8aUvA&oh=00_AQVbNr80s7WWvYqg8jzirjz8b69Mt0anveyhpJaxBprSHA&oe=6B31744F",
+      "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/480178196_656878353443144_3903971609155200765_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8AML4_vhgmoQ7kNvwHtdqUS&_nc_oc=Adqv-Baz4X--GZik_Iq_p2f4JRUbl6kLPKOe8CXU7my41W7pxMS55veASYl6RMq9w2k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=APyxFHYEAAAA&_nc_gid=Pr8Vh2EfCfzxOlv9uT0D6w&_nc_tpa=Q5bMBQLSBPUTCxTODMoiYyP0spKQovhP508ypYI2DZx5069bQj_9sx9tUQQblKIZTX6ETcLuY31-b54tXA&oh=00_AQXEkq16LmPYN5w1sXJPBnBzNFvBIfq01OoP_pTCXlCAlA&oe=6B31E4CF",
       "cover": "covers/103075448823440_262592929538357.jpg",
       "reach": null,
       "likes": 0,
@@ -2672,42 +2743,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
-          "reach": null,
-          "inter": 0
-        }
-      ]
-    },
-    {
-      "red": "FB",
-      "tipo": "Added Photos",
-      "id": "103075448823440_255985726865744",
-      "permalink": "https://www.facebook.com/1051195277418476/posts/255985726865744",
-      "fecha": "2023-04-12",
-      "titulo": "Alcanza tus metas financieras 📈",
-      "thumb": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/480150936_656857110111935_2364683958052407952_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TxKbTPOVsQEQ7kNvwHS3uT1&_nc_oc=AdqJ_Uk-adwnAWTjm7XUiQXdPjS5RfUsrn_5cRhKA7dYDjNyvWLln_Fcs0xtmipLGJE&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=APyxFHYEAAAA&_nc_gid=j2rdZTeKFb2XmFkrB4tXTg&_nc_tpa=Q5bMBQKo_f66rL2x1x9k9hwqpinImmuYG7OLyO2zLYZFb6g2t0eVcNWyn5yiquoHhJcGk_HYHaOjEdoxnw&oh=00_AQXZKIPywltANWYjKNmUlk87ldFwQ_mo_E-P19hNJXlRAg&oe=6B319526",
-      "cover": "covers/103075448823440_255985726865744.jpg",
-      "reach": null,
-      "likes": 0,
-      "comments": 0,
-      "shares": null,
-      "saves": null,
-      "clicks": 0,
-      "views": 0,
-      "profile_visits": null,
-      "follows": null,
-      "reach_follower": null,
-      "reach_nonfollower": null,
-      "interacciones": 0,
-      "er": null,
-      "save_rate": null,
-      "cuenta": "yod",
-      "cuenta_nombre": "Yo Desarrollo",
-      "leads_atribuidos": 0,
-      "citas_atribuidas": 0,
-      "serie": [
-        {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": null,
           "inter": 0
         }
@@ -2720,7 +2756,7 @@
       "permalink": "https://www.instagram.com/p/CqlmP1ctL1V/",
       "fecha": "2023-04-03",
       "titulo": "¿Estás buscando comprar una propiedad? Si es así, te recomendamos encarecidamente que te a",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/480154110_656857090111937_5465243980251546621_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m7ayvLsURS8Q7kNvwFURrtS&_nc_oc=AdrZezTHnvJl0n7Zi0xn5NDSTQ4f_DFz9k1VQib6ak-K2oCJ4cyRnCa6HvrYLwhoU9g&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXbEi0Xbao1QfiQfFjlAN4HO0ErQDY93V0zqpfEF79a7w&oe=6B319FA1",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/480154110_656857090111937_5465243980251546621_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=kVpuqM9Rkh0Q7kNvwHNZWzC&_nc_oc=AdqelfgIP1sPGOxdtHuZ31YOTM61TKiSdFwbYRKMm61ttDIyTjcPnPIsb1ahOykDVwI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQU7nqX7uKuFCT7dwDbnh5ORZMGhVSegT7ZQ3Y_utm7L7w&oe=6B31D7E1",
       "cover": "covers/17932843610536698.jpg",
       "reach": 11,
       "likes": 2,
@@ -2743,7 +2779,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 11,
           "inter": 2
         }
@@ -2756,7 +2792,7 @@
       "permalink": "https://www.instagram.com/p/Co8BqEBJVFY/",
       "fecha": "2023-02-21",
       "titulo": "En palabras sencillas el crowdfunding varias personas forman un fondo para cumplir con su ",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t39.30808-6/477803793_655585060239140_6655236284460691740_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mWeeAyyTy24Q7kNvwExcAEv&_nc_oc=Adp_D112HhtQ9dykhmO2FLGpnpp933QmNR4W9nNdRYms8IhJ6cn-GwD9QMyFutVqCZk&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUidFixzSk6CvFuF41OEvsN5SllH3p_GjnaZM1L5DhWcw&oe=6B317B1A",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/477803793_655585060239140_6655236284460691740_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=pVK69XhQLykQ7kNvwHOvCMM&_nc_oc=AdrVfm7Bv3inX0tSTP9ZgETIp5JIR1tBto9cVtjQuXpfabMgoI0EohEK8LhmzCYEsWY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQV2qsOlsiHXcRE47cxtTBOW1QgsGU6F6yKSN9KB9IZlqw&oe=6B31EB9A",
       "cover": "covers/17960256176344515.jpg",
       "reach": 8,
       "likes": 3,
@@ -2779,7 +2815,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 8,
           "inter": 5
         }
@@ -2792,7 +2828,7 @@
       "permalink": "https://www.instagram.com/p/Cky3qitJNWx/",
       "fecha": "2022-11-10",
       "titulo": "Los inversionistas saben que nunca es demasiado pronto para empezar a preparar tu retiro.",
-      "thumb": "https://scontent-dfw5-2.cdninstagram.com/v/t39.30808-6/476898353_653259230471723_7499575087658536842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OpjGvHBvKJkQ7kNvwG1nRNz&_nc_oc=AdqQSoKUlc1wkSDXmBTLOhOG8wB_AB1YmUGsaXjSPPiJOU9SlH2GrPL_5wlSGCT_FwI&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWiwcqJfq91ffdtGyLFr9Iimgy1Af1q9H9x7sxCW78kQw&oe=6B319953",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/476898353_653259230471723_7499575087658536842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=OpjGvHBvKJkQ7kNvwEidlHO&_nc_oc=Adpvy-37X2kD3fnChRK4BjoSfJZGQAiGd9S5sD99Dl22wtNkNkOqDdF5YDvgkQuVwc4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQWMEHpVB2HKLoji-rwZrVOhIL86E-jc-KY-kkt9xisU7Q&oe=6B3209D3",
       "cover": "covers/18231053002196386.jpg",
       "reach": 27,
       "likes": 3,
@@ -2815,7 +2851,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 27,
           "inter": 3
         }
@@ -2828,7 +2864,7 @@
       "permalink": "https://www.instagram.com/p/CktYj5ANPGg/",
       "fecha": "2022-11-08",
       "titulo": "¿Sabías que invertir en desarrollos inmobiliarios puede convertirse en una gran alternativ",
-      "thumb": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/476633248_653259207138392_623041377466386625_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0FBIZNw7lLUQ7kNvwGlVADV&_nc_oc=Ado5_xl_hDdgbaTl6jCD41nGZIn7zP9enajltpME7SPbkzT9UOmM8FzK9HZfCjmCdPA&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWbezgwdg0qMNSs50ZOLB492P8Sx4PjOwrNgAOTr8tZ5w&oe=6B31712E",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/476633248_653259207138392_623041377466386625_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=zKFUrQflPgUQ7kNvwG-dre7&_nc_oc=AdqcTyyk-7yQr798K3c6u-0url-Kabokn7QV2mALZKdG3jPjuxFx4MUGd7NUWXqTrl0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQVZhiWeiPBP1ejC7mG7pgv2_bQxiJaPJ_qB-7943ubPiA&oe=6B31E1AE",
       "cover": "covers/18095815288307290.jpg",
       "reach": 29,
       "likes": 1,
@@ -2851,7 +2887,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 29,
           "inter": 1
         }
@@ -2864,7 +2900,7 @@
       "permalink": "https://www.instagram.com/p/Cc8XsmYLLXl/",
       "fecha": "2022-04-29",
       "titulo": "🏡 Casa Aria es un proyecto de casa innovador en donde el diseño, la naturaleza y la tranqu",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/652783765_18109293130768841_1772637427059002679_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hUAcBfB1BpgQ7kNvwGfohcO&_nc_oc=AdqkC4troxO9hav22ZlP61iDaXbnk4guWZ7ON_QiQryWFP0IjzUReR9WmyujVH1edko&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXxeFBUpUogG1sWNswIpCaP95NKtJDvRlFUdFdFyD15Pw&oe=6B317965",
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/652783765_18109293130768841_1772637427059002679_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=hUAcBfB1BpgQ7kNvwEmRF14&_nc_oc=AdrcJZfHYeoJ2E9NYoheqSC1LMYwYKaq2LeZIIJ1OBs0Ig9HCBZOqWr_xSulqVjQpS4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQWIul0btmPSn4b796qid-ugeUAFq0cjOH31BQ5Nh0AWkQ&oe=6B31E9E5",
       "cover": "covers/18057868579309362.jpg",
       "reach": 6,
       "likes": 1,
@@ -2887,7 +2923,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 6,
           "inter": 1
         }
@@ -2900,7 +2936,7 @@
       "permalink": "https://www.instagram.com/p/CcyKtScLKF_/",
       "fecha": "2022-04-25",
       "titulo": "🏗 Comprar una casa o terreno suele ser de suma importancia para tomar la decisión financie",
-      "thumb": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/624328123_18036448073549925_52717675392803998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uQJtrNDjGlcQ7kNvwGvYFLh&_nc_oc=AdofE-38ErYkDpIuur5UHxIXFm9-gyajHbwMTW5ggeoZxrFVbFHsdU8znnyXY7Q3k5Y&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vTL8Mbrc35vEnZZLLpl5Pg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXXUcTZeSjGeedmLU1EyfoXlsg7OywRFpqdaU21TFP_6g&oe=6B318247",
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/624328123_18036448073549925_52717675392803998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=uQJtrNDjGlcQ7kNvwFFScCM&_nc_oc=AdoqwXGCG39o_wQ0YTvcGE74XqNeyfWg-nQyqRIusYBbwjzPLR46AFMPBwCixGYUFLI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FDjTYH-aYc85AOivpKSTOQ&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQXLwCAsOOTkkqGZ8gFzKEaN8LLZrBjiXB8sHRQx9niVIQ&oe=6B31F2C7",
       "cover": "covers/17891175533549925.jpg",
       "reach": 32,
       "likes": 0,
@@ -2923,7 +2959,7 @@
       "citas_atribuidas": 0,
       "serie": [
         {
-          "t": "2026-12-23 05:02",
+          "t": "2026-12-23 12:29",
           "reach": 32,
           "inter": 0
         }
@@ -2955,9 +2991,9 @@
   "leads_medicion_caida": true,
   "semana": {
     "actual": {
-      "posts": 6,
-      "reach": 165,
-      "interacciones": 8,
+      "posts": 8,
+      "reach": 186,
+      "interacciones": 12,
       "guardados": 0
     },
     "anterior": {
@@ -2967,6 +3003,6 @@
       "guardados": 0
     }
   },
-  "dias_sin_publicar": 1,
+  "dias_sin_publicar": 0,
   "leads_utm_activo": true
 }
